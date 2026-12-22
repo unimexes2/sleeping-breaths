@@ -26,8 +26,8 @@
     <string name="dog_with_limit">Pies, limit %1$d</string>
     <string name="count_breaths">Policz oddechy</string>
     <string name="no_counts">Nie ma jeszcze pomiarów. Poczekaj, aż %1$s zaśnie, i dotknij „Policz oddechy”.</string>
-    <string name="type_old_numbers">Wpisz wcześniejsze wyniki</string>
-    <string name="type_a_number">Wpisz wynik</string>
+    <string name="add_past">Dodaj wcześniejszy pomiar</string>
+    <string name="add_past_help">Dla pomiaru wykonanego bez tej aplikacji. Wpisz wynik i wybierz, kiedy był pomiar.</string>
     <string name="breaths_a_minute">oddechy na minutę</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Dzisiaj</string>
@@ -47,6 +47,7 @@
     </plurals>
     <string name="ready_title">Czy %1$s śpi?</string>
     <string name="ready_how">Dotykaj ekranu za każdym razem, gdy klatka piersiowa się unosi. Wdech i wydech to jeden oddech.</string>
+    <string name="ready_hand">Jeśli to nie obudzi zwierzęcia, połóż lekko dłoń na klatce piersiowej, aby poczuć każdy oddech.</string>
     <string name="ready_panting">Nie licz, gdy zwierzę dyszy, mruczy lub śni. Poczekaj, aż oddech będzie spokojny.</string>
     <string name="seconds">%1$d sekund</string>
     <string name="start">Start</string>
@@ -111,6 +112,8 @@
     <string name="restore_failed">Nie udało się otworzyć tego pliku. Nic się nie zmieniło.</string>
     <string name="not_a_backup">Ten plik nie jest kopią z aplikacji Sleeping Breaths albo jest uszkodzony. Nic się nie zmieniło.</string>
     <string name="backup_is_newer">Ta kopia pochodzi z nowszej wersji aplikacji. Zaktualizuj aplikację i spróbuj ponownie.</string>
+    <string name="night_mode">Tryb nocny</string>
+    <string name="night_mode_help">Ekran pozostaje ciemny, żeby światło nie obudziło zwierzęcia.</string>
     <string name="about">O aplikacji</string>
     <string name="about_text">Za darmo, bez reklam i bez konta, na zawsze. Kod jest otwarty, na licencji MIT. Aplikacja nie ma dostępu do internetu.</string>
     <string name="privacy">Polityka prywatności</string>

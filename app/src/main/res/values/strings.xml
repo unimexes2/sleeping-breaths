@@ -28,8 +28,8 @@
     <!-- Home -->
     <string name="count_breaths">Count breaths</string>
     <string name="no_counts">Nothing counted yet. Wait until %1$s is asleep, then tap “Count breaths”.</string>
-    <string name="type_old_numbers">Type in numbers from before</string>
-    <string name="type_a_number">Type a number</string>
+    <string name="add_past">Add a past count</string>
+    <string name="add_past_help">For a count you made without this app. Type the number and choose when you counted.</string>
     <string name="breaths_a_minute">breaths a minute</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Today</string>
@@ -49,6 +49,7 @@
     <!-- Counting -->
     <string name="ready_title">Is %1$s asleep?</string>
     <string name="ready_how">Tap the screen each time the chest rises. In and out is one breath.</string>
+    <string name="ready_hand">If it doesn\'t wake them, rest a hand lightly on the chest to feel each breath.</string>
     <string name="ready_panting">Don\'t count while your pet is panting, purring or dreaming. Wait until the breathing is calm.</string>
     <string name="seconds">%1$d seconds</string>
     <string name="start">Start</string>
@@ -113,6 +114,8 @@
     <string name="restore_failed">This file could not be opened. Nothing was changed.</string>
     <string name="not_a_backup">This file is not a Sleeping Breaths backup, or it is damaged. Nothing was changed.</string>
     <string name="backup_is_newer">This backup was made by a newer version of the app. Update the app, then try again.</string>
+    <string name="night_mode">Night mode</string>
+    <string name="night_mode_help">Keeps the screen dark, so the light doesn\'t wake your pet.</string>
     <string name="about">About</string>
     <string name="about_text">Free, with no ads and no account, for good. The code is open, under the MIT licence. The app has no access to the internet.</string>
     <string name="privacy">Privacy policy</string>

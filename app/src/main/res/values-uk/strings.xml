@@ -26,8 +26,8 @@
     <string name="dog_with_limit">Собака, межа %1$d</string>
     <string name="count_breaths">Порахувати вдихи</string>
     <string name="no_counts">Вимірювань ще немає. Зачекайте, поки %1$s засне, і натисніть «Порахувати вдихи».</string>
-    <string name="type_old_numbers">Ввести попередні результати</string>
-    <string name="type_a_number">Ввести число</string>
+    <string name="add_past">Додати минуле вимірювання</string>
+    <string name="add_past_help">Для вимірювання, зробленого без цього застосунку. Введіть число й виберіть, коли ви рахували.</string>
     <string name="breaths_a_minute">вдихів за хвилину</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Сьогодні</string>
@@ -47,6 +47,7 @@
     </plurals>
     <string name="ready_title">%1$s спить?</string>
     <string name="ready_how">Торкайтеся екрана щоразу, коли грудна клітка піднімається. Вдих і видих разом рахуються за один.</string>
+    <string name="ready_hand">Якщо улюбленець не прокинеться, легенько покладіть руку йому на груди, щоб відчувати кожен вдих.</string>
     <string name="ready_panting">Не рахуйте, якщо улюбленець часто дихає з відкритою пащею, муркоче або бачить сон. Дочекайтеся спокійного дихання.</string>
     <string name="seconds">%1$d секунд</string>
     <string name="start">Старт</string>
@@ -111,6 +112,8 @@
     <string name="restore_failed">Не вдалося відкрити цей файл. Нічого не змінилося.</string>
     <string name="not_a_backup">Цей файл не є копією Sleeping Breaths або пошкоджений. Нічого не змінилося.</string>
     <string name="backup_is_newer">Цю копію створено в новішій версії застосунку. Оновіть застосунок і спробуйте ще раз.</string>
+    <string name="night_mode">Нічний режим</string>
+    <string name="night_mode_help">Екран залишається темним, щоб світло не розбудило улюбленця.</string>
     <string name="about">Про застосунок</string>
     <string name="about_text">Безкоштовно, без реклами й без облікового запису, назавжди. Код відкритий за ліцензією MIT. Застосунок не має доступу до інтернету.</string>
     <string name="privacy">Політика конфіденційності</string>

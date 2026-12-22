@@ -26,8 +26,8 @@
     <string name="dog_with_limit">Собака, предел %1$d</string>
     <string name="count_breaths">Посчитать вдохи</string>
     <string name="no_counts">Замеров пока нет. Подождите, пока %1$s уснёт, и нажмите «Посчитать вдохи».</string>
-    <string name="type_old_numbers">Ввести прежние результаты</string>
-    <string name="type_a_number">Ввести число</string>
+    <string name="add_past">Добавить прошлый замер</string>
+    <string name="add_past_help">Для замера, сделанного без этого приложения. Введите число и выберите, когда вы считали.</string>
     <string name="breaths_a_minute">вдохов в минуту</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Сегодня</string>
@@ -47,6 +47,7 @@
     </plurals>
     <string name="ready_title">%1$s спит?</string>
     <string name="ready_how">Касайтесь экрана каждый раз, когда грудная клетка поднимается. Вдох и выдох вместе считаются за один.</string>
+    <string name="ready_hand">Если питомец не проснётся, слегка положите руку ему на грудь, чтобы чувствовать каждый вдох.</string>
     <string name="ready_panting">Не считайте, если питомец часто дышит с открытой пастью, мурлычет или видит сон. Дождитесь спокойного дыхания.</string>
     <string name="seconds">%1$d секунд</string>
     <string name="start">Старт</string>
@@ -111,6 +112,8 @@
     <string name="restore_failed">Не удалось открыть этот файл. Ничего не изменилось.</string>
     <string name="not_a_backup">Этот файл не является копией Sleeping Breaths или повреждён. Ничего не изменилось.</string>
     <string name="backup_is_newer">Эта копия создана в более новой версии приложения. Обновите приложение и попробуйте снова.</string>
+    <string name="night_mode">Ночной режим</string>
+    <string name="night_mode_help">Экран остаётся тёмным, чтобы свет не разбудил питомца.</string>
     <string name="about">О приложении</string>
     <string name="about_text">Бесплатно, без рекламы и без учётной записи, навсегда. Код открыт по лицензии MIT. У приложения нет доступа к интернету.</string>
     <string name="privacy">Политика конфиденциальности</string>

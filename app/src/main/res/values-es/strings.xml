@@ -25,8 +25,8 @@
     <string name="dog_with_limit">Perro, límite %1$d</string>
     <string name="count_breaths">Contar respiraciones</string>
     <string name="no_counts">Aún no hay mediciones. Espera a que %1$s se duerma y toca «Contar respiraciones».</string>
-    <string name="type_old_numbers">Escribir números anteriores</string>
-    <string name="type_a_number">Escribir un número</string>
+    <string name="add_past">Añadir medición anterior</string>
+    <string name="add_past_help">Para una medición que hiciste sin esta aplicación. Escribe el número y elige cuándo contaste.</string>
     <string name="breaths_a_minute">respiraciones por minuto</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Hoy</string>
@@ -45,6 +45,7 @@
     </plurals>
     <string name="ready_title">¿%1$s está durmiendo?</string>
     <string name="ready_how">Toca la pantalla cada vez que suba el pecho. Inspirar y espirar cuenta como una sola respiración.</string>
+    <string name="ready_hand">Si no se despierta, apoya la mano con suavidad en el pecho para notar cada respiración.</string>
     <string name="ready_panting">No cuentes si tu mascota jadea, ronronea o sueña. Espera a que respire con calma.</string>
     <string name="seconds">%1$d segundos</string>
     <string name="start">Empezar</string>
@@ -106,6 +107,8 @@
     <string name="restore_failed">No se pudo abrir este archivo. No ha cambiado nada.</string>
     <string name="not_a_backup">Este archivo no es una copia de Sleeping Breaths o está dañado. No ha cambiado nada.</string>
     <string name="backup_is_newer">Esta copia se hizo con una versión más nueva de la aplicación. Actualízala y vuelve a intentarlo.</string>
+    <string name="night_mode">Modo nocturno</string>
+    <string name="night_mode_help">Mantiene la pantalla oscura para que la luz no despierte a tu mascota.</string>
     <string name="about">Acerca de</string>
     <string name="about_text">Gratis, sin anuncios y sin cuenta, para siempre. El código es abierto, con licencia MIT. La aplicación no tiene acceso a Internet.</string>
     <string name="privacy">Política de privacidad</string>

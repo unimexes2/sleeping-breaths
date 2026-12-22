@@ -4,11 +4,11 @@ An Android app that counts a sleeping cat's or dog's breaths and keeps the numbe
 A rising breathing rate during sleep can be an early sign that heart disease is getting worse.
 
 Dedicated to Glasha, a much-loved cat who had heart disease.
-The cat in the app and on its icon was made with Gemini. It is not a photo of Glasha.
+The cat in the app and on its icon, and the drawings that show how to count, were made with Gemini. None of them is a photo of Glasha.
 
 - Tap at every breath for 30 or 60 seconds. The count is saved at once.
 - See the history as a list and a chart, against the limit your vet gave you.
-- Type in older numbers from a notebook.
+- Add past counts you made without the app, for example from a notebook.
 - Save everything to a readable JSON file, and open it again on any phone.
 - 19 languages: Arabic, Chinese (simplified and traditional), Dutch, English, French, German, Hindi, Indonesian, Italian,
   Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Turkish, Ukrainian and Vietnamese.

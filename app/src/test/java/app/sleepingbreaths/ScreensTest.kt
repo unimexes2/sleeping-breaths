@@ -1,6 +1,7 @@
 package app.sleepingbreaths
 
 import android.app.Application
+import android.content.res.Configuration
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Row
@@ -11,6 +12,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.UriHandler
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.isRoot
 import androidx.compose.ui.test.junit4.createComposeRule
@@ -20,8 +22,10 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
+import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.unit.dp
 import androidx.test.core.app.ApplicationProvider
 import com.github.takahirom.roborazzi.captureRoboImage
@@ -33,6 +37,7 @@ import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
+import org.robolectric.shadows.ShadowDialog
 
 private const val PHONE = "w390dp-h844dp-xhdpi"
 
@@ -105,7 +110,7 @@ class ScreensTest {
         }
         picture("6-home")
         compose.onNodeWithText("No backup saved yet.").assertExists()
-        compose.onNodeWithText("Type a number").performClick()
+        compose.onNodeWithText("Add a past count").performClick()
         compose.onAllNodes(hasSetTextAction()).onFirst().performTextInput("250")
         compose.onNodeWithText("Enter a number from 1 to 200.").assertExists()
         picture("7-type")
@@ -230,6 +235,8 @@ class ScreensTest {
         picture("23-home-es")
         model.open(Screen.More)
         picture("24-more-es")
+        model.back(); model.open(Screen.EditReading(null))
+        picture("25-past-es")
     }
 
     private fun walk(name: String) {
@@ -245,6 +252,55 @@ class ScreensTest {
         picture("lang-$name-3-low")
         model.back(); model.open(Screen.More)
         picture("lang-$name-4-more")
+        model.back(); model.open(Screen.EditReading(null))
+        picture("lang-$name-5-past")
+    }
+
+    @Test
+    fun aDogGetsTheDogPicture() {
+        val model = AppModel(app)
+        model.save(Pet("Rex", false))
+        compose.setContent { App(model) }
+        model.open(Screen.Count)
+        picture("26-ready-dog")
+    }
+
+    @Test
+    fun nightModeStaysOn() {
+        fill(*month)
+        val model = AppModel(app)
+        compose.setContent { App(model) }
+        compose.onNodeWithContentDescription("Night mode").performClick()
+        assertTrue(model.night)
+        picture("28-home-night")
+        assertTrue("remembered after closing the app", AppModel(app).night)
+        model.open(Screen.EditReading(null))
+        compose.onNodeWithText("Today").performClick()
+        val dialog = ShadowDialog.getLatestDialog()
+        assertEquals("the date window is dark too", Configuration.UI_MODE_NIGHT_YES, dialog.context.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK)
+        dialog.dismiss()
+        model.back(); model.open(Screen.More)
+        compose.onNodeWithText("Night mode").performScrollTo()
+        picture("29-more-night")
+        compose.onNodeWithText("Night mode").performClick()
+        assertTrue(!model.night)
+        picture("30-more-day")
+    }
+
+    /** Two digits once broke onto two lines in Arabic. */
+    @Test
+    @Config(qualifiers = "ar-rEG-ldrtl-w360dp-h806dp-xhdpi")
+    fun bigNumberStaysOnOneLine() {
+        fill(128)
+        val model = AppModel(app)
+        compose.setContent { App(model) }
+        val layouts = mutableListOf<TextLayoutResult>()
+        compose.onAllNodesWithText("١٢٨", useUnmergedTree = true).onFirst().performSemanticsAction(SemanticsActions.GetTextLayoutResult) { it(layouts) }
+        val number = layouts.single()
+        assertEquals("one line", 1, number.lineCount)
+        assertEquals("no digit is lost", 3, number.getLineEnd(0, visibleEnd = true))
+        assertTrue("nothing is cut off", number.getLineRight(0) - number.getLineLeft(0) <= number.size.width + 1)
+        picture("27-number-ar")
     }
 
     @Test @Config(qualifiers = "ja-rJP-w360dp-h806dp-xhdpi") fun japanese() = walk("ja")

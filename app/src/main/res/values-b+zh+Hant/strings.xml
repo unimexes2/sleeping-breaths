@@ -23,8 +23,8 @@
     <string name="dog_with_limit">狗，上限 %1$d</string>
     <string name="count_breaths">數呼吸</string>
     <string name="no_counts">還沒有記錄。等%1$s睡著後，輕觸「數呼吸」。</string>
-    <string name="type_old_numbers">輸入以前的數字</string>
-    <string name="type_a_number">輸入數字</string>
+    <string name="add_past">新增以前的記錄</string>
+    <string name="add_past_help">用於新增沒有用本應用程式數的記錄。輸入數字，並選擇當時數的時間。</string>
     <string name="breaths_a_minute">次/分鐘</string>
     <string name="day_at_time">%1$s %2$s</string>
     <string name="today">今天</string>
@@ -41,6 +41,7 @@
     </plurals>
     <string name="ready_title">%1$s睡著了嗎？</string>
     <string name="ready_how">每次胸部鼓起時點一下螢幕。一吸一呼算一次呼吸。</string>
+    <string name="ready_hand">如果不會吵醒牠，可以把手輕輕放在牠的胸口，感受每次呼吸。</string>
     <string name="ready_panting">寵物喘氣、發出呼嚕聲或作夢時不要數。等呼吸平穩後再數。</string>
     <string name="seconds">%1$d 秒</string>
     <string name="start">開始</string>
@@ -96,6 +97,8 @@
     <string name="restore_failed">無法開啟這個檔案。沒有任何變更。</string>
     <string name="not_a_backup">這個檔案不是 Sleeping Breaths 的備份，或者已損壞。沒有任何變更。</string>
     <string name="backup_is_newer">這個備份來自較新版本的應用程式。請更新應用程式後再試。</string>
+    <string name="night_mode">夜間模式</string>
+    <string name="night_mode_help">讓螢幕保持深色，避免光線吵醒寵物。</string>
     <string name="about">關於</string>
     <string name="about_text">永久免費，沒有廣告，也不需要帳號。程式碼以 MIT 授權條款公開。應用程式不會連上網際網路。</string>
     <string name="privacy">隱私權政策</string>

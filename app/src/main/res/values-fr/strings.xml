@@ -27,8 +27,8 @@
 
     <string name="count_breaths">Compter les respirations</string>
     <string name="no_counts">Aucune mesure pour l\'instant. Attendez que %1$s dorme, puis touchez «\u00A0Compter les respirations\u00A0».</string>
-    <string name="type_old_numbers">Saisir d\'anciens chiffres</string>
-    <string name="type_a_number">Saisir un chiffre</string>
+    <string name="add_past">Ajouter une ancienne mesure</string>
+    <string name="add_past_help">Pour une mesure faite sans cette application. Saisissez le chiffre et choisissez quand vous avez compté.</string>
     <string name="breaths_a_minute">respirations par minute</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Aujourd\'hui</string>
@@ -48,6 +48,7 @@
 
     <string name="ready_title">%1$s dort\u202F?</string>
     <string name="ready_how">Touchez l\'écran chaque fois que la poitrine se soulève. Inspirer et expirer compte pour une respiration.</string>
+    <string name="ready_hand">Si cela ne le réveille pas, posez doucement une main sur sa poitrine pour sentir chaque respiration.</string>
     <string name="ready_panting">Ne comptez pas si votre animal halète, ronronne ou rêve. Attendez que la respiration soit calme.</string>
     <string name="seconds">%1$d secondes</string>
     <string name="start">Démarrer</string>
@@ -112,6 +113,8 @@
     <string name="restore_failed">Ce fichier n\'a pas pu être ouvert. Rien n\'a changé.</string>
     <string name="not_a_backup">Ce fichier n\'est pas une sauvegarde de Sleeping Breaths, ou il est abîmé. Rien n\'a changé.</string>
     <string name="backup_is_newer">Cette sauvegarde vient d\'une version plus récente. Mettez l\'application à jour, puis réessayez.</string>
+    <string name="night_mode">Mode nuit</string>
+    <string name="night_mode_help">Garde l\'écran sombre pour que la lumière ne réveille pas votre animal.</string>
     <string name="about">À propos</string>
     <string name="about_text">Gratuit, sans publicité et sans compte, pour toujours. Le code est ouvert, sous licence MIT. L\'application n\'a pas accès à Internet.</string>
     <string name="privacy">Politique de confidentialité</string>

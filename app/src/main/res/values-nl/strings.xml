@@ -24,8 +24,8 @@
     <string name="dog_with_limit">Hond, grens %1$d</string>
     <string name="count_breaths">Ademhalingen tellen</string>
     <string name="no_counts">Nog niets geteld. Wacht tot %1$s slaapt en tik dan op ‘Ademhalingen tellen’.</string>
-    <string name="type_old_numbers">Eerdere getallen invullen</string>
-    <string name="type_a_number">Getal invullen</string>
+    <string name="add_past">Eerdere meting toevoegen</string>
+    <string name="add_past_help">Voor een meting die je zonder deze app deed. Vul het getal in en kies wanneer je hebt geteld.</string>
     <string name="breaths_a_minute">ademhalingen per minuut</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Vandaag</string>
@@ -43,6 +43,7 @@
     </plurals>
     <string name="ready_title">Slaapt %1$s?</string>
     <string name="ready_how">Tik op het scherm telkens als de borst omhooggaat. In- en uitademen telt als één ademhaling.</string>
+    <string name="ready_hand">Als je dier er niet wakker van wordt, leg dan een hand licht op de borst om elke ademhaling te voelen.</string>
     <string name="ready_panting">Tel niet als je huisdier hijgt, spint of droomt. Wacht tot de ademhaling rustig is.</string>
     <string name="seconds">%1$d seconden</string>
     <string name="start">Start</string>
@@ -101,6 +102,8 @@
     <string name="restore_failed">Dit bestand kon niet worden geopend. Er is niets veranderd.</string>
     <string name="not_a_backup">Dit bestand is geen back-up van Sleeping Breaths of het is beschadigd. Er is niets veranderd.</string>
     <string name="backup_is_newer">Deze back-up komt uit een nieuwere versie van de app. Werk de app bij en probeer het opnieuw.</string>
+    <string name="night_mode">Nachtmodus</string>
+    <string name="night_mode_help">Houdt het scherm donker, zodat het licht je dier niet wekt.</string>
     <string name="about">Over de app</string>
     <string name="about_text">Gratis, zonder advertenties en zonder account, voor altijd. De code is open, onder de MIT-licentie. De app heeft geen toegang tot internet.</string>
     <string name="privacy">Privacybeleid</string>

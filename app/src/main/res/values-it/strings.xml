@@ -25,8 +25,8 @@
     <string name="dog_with_limit">Cane, limite %1$d</string>
     <string name="count_breaths">Conta i respiri</string>
     <string name="no_counts">Ancora nessuna misurazione. Aspetta che %1$s dorma, poi tocca «Conta i respiri».</string>
-    <string name="type_old_numbers">Inserisci numeri precedenti</string>
-    <string name="type_a_number">Inserisci un numero</string>
+    <string name="add_past">Aggiungi misurazione passata</string>
+    <string name="add_past_help">Per una misurazione fatta senza questa app. Scrivi il numero e scegli quando hai contato.</string>
     <string name="breaths_a_minute">respiri al minuto</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Oggi</string>
@@ -45,6 +45,7 @@
     </plurals>
     <string name="ready_title">%1$s sta dormendo?</string>
     <string name="ready_how">Tocca lo schermo ogni volta che il petto si solleva. Inspirare ed espirare conta come un solo respiro.</string>
+    <string name="ready_hand">Se non si sveglia, appoggia leggermente una mano sul petto per sentire ogni respiro.</string>
     <string name="ready_panting">Non contare se il tuo animale ansima, fa le fusa o sogna. Aspetta che il respiro sia calmo.</string>
     <string name="seconds">%1$d secondi</string>
     <string name="start">Avvia</string>
@@ -106,6 +107,8 @@
     <string name="restore_failed">Impossibile aprire questo file. Non è cambiato nulla.</string>
     <string name="not_a_backup">Questo file non è un backup di Sleeping Breaths oppure è danneggiato. Non è cambiato nulla.</string>
     <string name="backup_is_newer">Questo backup viene da una versione più recente dell\'app. Aggiorna l\'app e riprova.</string>
+    <string name="night_mode">Modalità notte</string>
+    <string name="night_mode_help">Mantiene lo schermo scuro, così la luce non sveglia il tuo animale.</string>
     <string name="about">Informazioni</string>
     <string name="about_text">Gratis, senza pubblicità e senza account, per sempre. Il codice è aperto, con licenza MIT. L\'app non ha accesso a Internet.</string>
     <string name="privacy">Informativa sulla privacy</string>

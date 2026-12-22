@@ -2,12 +2,16 @@ package app.sleepingbreaths
 
 import android.app.DatePickerDialog
 import android.app.TimePickerDialog
+import android.content.Context
+import android.content.res.Configuration
 import android.text.format.DateFormat
+import android.view.ContextThemeWrapper
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts.CreateDocument
 import androidx.activity.result.contract.ActivityResultContracts.OpenDocument
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
@@ -19,6 +23,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.AlertDialog
@@ -26,6 +31,7 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -116,9 +122,9 @@ private fun PetForm(pet: Pet?, button: Int, onSave: (Pet) -> Unit) = Column {
 
 /** Types in a number, or changes one. For new numbers the page stays open, to copy a notebook quickly. */
 @Composable
-fun ReadingScreen(model: AppModel, reading: Reading?) = Page(stringResource(if (reading == null) R.string.type_a_number else R.string.change_count), model::back) {
+fun ReadingScreen(model: AppModel, reading: Reading?) = Page(stringResource(if (reading == null) R.string.add_past else R.string.change_count), model::back) {
     val pet = model.pet ?: return@Page
-    val context = LocalContext.current
+    val context = LocalContext.current.let { if (model.night) it.atNight() else it }
     val numberNow = reading?.let { numberText(it.perMinute) }.orEmpty()
     var number by rememberSaveable { mutableStateOf(numberNow) }
     var at by rememberSaveable { mutableLongStateOf(reading?.at ?: System.currentTimeMillis()) }
@@ -126,6 +132,7 @@ fun ReadingScreen(model: AppModel, reading: Reading?) = Page(stringResource(if (
     val rate = number.toIntOrNull()?.takeIf { it in POSSIBLE_RATES }
     val future = at > System.currentTimeMillis()
 
+    if (reading == null) Text(stringResource(R.string.add_past_help), Modifier.padding(bottom = 16.dp), color = MaterialTheme.colorScheme.onSurfaceVariant)
     OutlinedTextField(
         number, { number = it.filter(Char::isDigit).take(3) }, Modifier.fillMaxWidth(), singleLine = true, shape = FieldShape,
         label = { Text(stringResource(R.string.breaths_a_minute)) },
@@ -198,6 +205,16 @@ fun MoreScreen(model: AppModel) = Page(stringResource(R.string.more), model::bac
         }
     }
 
+    if (nightIsAChoice(model)) Card(Modifier.padding(top = 16.dp)) {
+        Row(Modifier.fillMaxWidth().toggleable(model.night, role = Role.Switch, onValueChange = model::chooseNight), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f).padding(end = 16.dp)) {
+                Text(stringResource(R.string.night_mode), style = MaterialTheme.typography.titleMedium)
+                Text(stringResource(R.string.night_mode_help), Modifier.padding(top = 4.dp), color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            Switch(model.night, null)
+        }
+    }
+
     SectionTitle(stringResource(R.string.about), Modifier.padding(top = 32.dp, bottom = 4.dp))
     Text(stringResource(R.string.about_text))
     Text(stringResource(R.string.about_not_vet), Modifier.padding(top = 12.dp))
@@ -232,3 +249,12 @@ private fun restorer(model: AppModel): () -> Unit {
 @Composable
 private fun DeleteButton(text: String, onClick: () -> Unit) =
     TextButton(onClick, Modifier.padding(top = 8.dp), colors = ButtonDefaults.textButtonColors(contentColor = MaterialTheme.colorScheme.error)) { Text(text) }
+
+/** On a phone that is already dark there is nothing to switch. */
+@Composable
+fun nightIsAChoice(model: AppModel) = model.night || !isSystemInDarkTheme()
+
+/** Android's own date and time windows follow the phone, so they have to be told. */
+private fun Context.atNight() = ContextThemeWrapper(this, R.style.App).apply {
+    applyOverrideConfiguration(Configuration().apply { uiMode = Configuration.UI_MODE_NIGHT_YES })
+}

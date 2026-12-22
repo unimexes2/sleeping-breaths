@@ -56,7 +56,6 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.em
 import java.time.Instant
 import java.time.ZoneId
 import java.time.ZonedDateTime
@@ -134,11 +133,11 @@ fun <T> Choice(options: List<Pair<T, String>>, chosen: T?, modifier: Modifier = 
 fun Card(modifier: Modifier = Modifier, body: @Composable ColumnScope.() -> Unit) =
     Column(modifier.fillMaxWidth().background(MaterialTheme.colorScheme.surfaceContainerLowest, RoundedCornerShape(20.dp)).padding(20.dp), content = body)
 
-/** The big number. Already large, so it doesn't grow with the text size and push the advice off a small screen. */
+/** The big number. No letter spacing: with it, Arabic digits lost their last one or broke onto two lines. Already large, so it doesn't grow with the text size and push the advice off a small screen. */
 @Composable
 fun BigNumber(value: Int, color: Color, size: Dp = 96.dp) {
     val points = with(LocalDensity.current) { size.toSp() }
-    Text(numberText(value), color = color, style = TextStyle(fontSize = points, lineHeight = points, fontWeight = FontWeight.Medium, letterSpacing = (-0.03).em, fontFeatureSettings = "tnum"))
+    Text(numberText(value), color = color, style = TextStyle(fontSize = points, lineHeight = points, fontWeight = FontWeight.Medium, fontFeatureSettings = "tnum"))
 }
 
 /** The mark of the app: a chest that rises inside a ring that runs out. Both go from 0 to 1. */

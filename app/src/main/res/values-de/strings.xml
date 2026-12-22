@@ -24,8 +24,8 @@
     <string name="dog_with_limit">Hund, Grenzwert %1$d</string>
     <string name="count_breaths">Atemzüge zählen</string>
     <string name="no_counts">Noch keine Messungen. Warten Sie, bis %1$s schläft, und tippen Sie dann auf „Atemzüge zählen“.</string>
-    <string name="type_old_numbers">Frühere Zahlen eintragen</string>
-    <string name="type_a_number">Zahl eintragen</string>
+    <string name="add_past">Frühere Messung eintragen</string>
+    <string name="add_past_help">Für eine Messung, die Sie ohne diese App gemacht haben. Geben Sie die Zahl ein und wählen Sie, wann Sie gezählt haben.</string>
     <string name="breaths_a_minute">Atemzüge pro Minute</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Heute</string>
@@ -43,6 +43,7 @@
     </plurals>
     <string name="ready_title">Schläft %1$s?</string>
     <string name="ready_how">Tippen Sie jedes Mal auf den Bildschirm, wenn sich der Brustkorb hebt. Ein- und Ausatmen zählt als ein Atemzug.</string>
+    <string name="ready_hand">Wenn das Tier dabei nicht aufwacht, legen Sie eine Hand leicht auf die Brust, um jeden Atemzug zu spüren.</string>
     <string name="ready_panting">Zählen Sie nicht, wenn Ihr Tier hechelt, schnurrt oder träumt. Warten Sie, bis es ruhig atmet.</string>
     <string name="seconds">%1$d Sekunden</string>
     <string name="start">Start</string>
@@ -101,6 +102,8 @@
     <string name="restore_failed">Diese Datei konnte nicht geöffnet werden. Es wurde nichts geändert.</string>
     <string name="not_a_backup">Diese Datei ist keine Sicherung von Sleeping Breaths oder sie ist beschädigt. Es wurde nichts geändert.</string>
     <string name="backup_is_newer">Diese Sicherung stammt aus einer neueren Version der App. Aktualisieren Sie die App und versuchen Sie es noch einmal.</string>
+    <string name="night_mode">Nachtmodus</string>
+    <string name="night_mode_help">Hält den Bildschirm dunkel, damit das Licht Ihr Tier nicht weckt.</string>
     <string name="about">Über die App</string>
     <string name="about_text">Kostenlos, ohne Werbung und ohne Konto, für immer. Der Code ist offen, unter der MIT-Lizenz. Die App hat keinen Zugriff auf das Internet.</string>
     <string name="privacy">Datenschutzerklärung</string>

@@ -1,7 +1,9 @@
 package app.sleepingbreaths
 
 import android.app.Application
+import android.app.UiModeManager
 import android.net.Uri
+import android.os.Build
 import android.os.SystemClock
 import androidx.annotation.PluralsRes
 import androidx.annotation.StringRes
@@ -47,6 +49,28 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         private set
     var busy by mutableStateOf(false)
         private set
+
+    /** Keeps every screen dark. When off, the app looks like the rest of the phone. */
+    var night by mutableStateOf(settings.getBoolean("night", false))
+        private set
+
+    fun chooseNight(on: Boolean) {
+        night = on
+        settings.edit { putBoolean("night", on) }
+        tellAndroid()
+    }
+
+    /** So that the app is also dark while it opens, before it has drawn anything. */
+    private fun tellAndroid() {
+        if (Build.VERSION.SDK_INT < 31) return
+        getApplication<Application>().getSystemService(UiModeManager::class.java)
+            .setApplicationNightMode(if (night) UiModeManager.MODE_NIGHT_YES else UiModeManager.MODE_NIGHT_AUTO)
+    }
+
+    init {
+        // A copied setting on a new phone: Android there doesn't know yet.
+        if (night) tellAndroid()
+    }
 
     // --- Moving around ---
 

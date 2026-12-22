@@ -24,8 +24,8 @@
     <string name="dog_with_limit">कुत्ता, सीमा %1$d</string>
     <string name="count_breaths">साँसें गिनें</string>
     <string name="no_counts">अभी तक कोई माप नहीं है। %1$s के सोने तक रुकें, फिर “साँसें गिनें” पर टैप करें।</string>
-    <string name="type_old_numbers">पुरानी संख्याएँ डालें</string>
-    <string name="type_a_number">संख्या डालें</string>
+    <string name="add_past">पुराना माप जोड़ें</string>
+    <string name="add_past_help">उस माप के लिए जो आपने इस ऐप के बिना लिया था। संख्या डालें और चुनें कि आपने कब गिना था।</string>
     <string name="breaths_a_minute">साँसें प्रति मिनट</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">आज</string>
@@ -43,6 +43,7 @@
     </plurals>
     <string name="ready_title">क्या %1$s नींद में है?</string>
     <string name="ready_how">हर बार छाती ऊपर उठने पर स्क्रीन पर टैप करें। साँस लेना और छोड़ना मिलाकर एक साँस है।</string>
+    <string name="ready_hand">अगर इससे उसकी नींद न टूटे, तो हर साँस महसूस करने के लिए उसकी छाती पर हल्के से हाथ रखें।</string>
     <string name="ready_panting">अगर आपका पालतू हाँफ रहा हो, घुरघुरा रहा हो या सपना देख रहा हो तो न गिनें। साँस शांत होने तक रुकें।</string>
     <string name="seconds">%1$d सेकंड</string>
     <string name="start">शुरू</string>
@@ -101,6 +102,8 @@
     <string name="restore_failed">यह फ़ाइल नहीं खुल सकी। कुछ नहीं बदला।</string>
     <string name="not_a_backup">यह फ़ाइल Sleeping Breaths का बैकअप नहीं है या खराब है। कुछ नहीं बदला।</string>
     <string name="backup_is_newer">यह बैकअप ऐप के नए वर्शन से बना है। ऐप अपडेट करें, फिर कोशिश करें।</string>
+    <string name="night_mode">रात मोड</string>
+    <string name="night_mode_help">स्क्रीन को गहरे रंग में रखता है, ताकि रोशनी से आपका पालतू न जागे।</string>
     <string name="about">ऐप के बारे में</string>
     <string name="about_text">हमेशा मुफ़्त, बिना विज्ञापन और बिना खाते के। कोड MIT लाइसेंस के तहत खुला है। ऐप के पास इंटरनेट की पहुँच नहीं है।</string>
     <string name="privacy">निजता नीति</string>

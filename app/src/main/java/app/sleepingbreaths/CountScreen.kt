@@ -4,12 +4,8 @@ import android.os.SystemClock
 import android.view.HapticFeedbackConstants
 import androidx.activity.compose.LocalActivity
 import androidx.compose.animation.core.Animatable
-import androidx.compose.animation.core.FastOutSlowInEasing
-import androidx.compose.animation.core.RepeatMode
-import androidx.compose.animation.core.animateFloat
-import androidx.compose.animation.core.infiniteRepeatable
-import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
@@ -18,15 +14,15 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawingPadding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.MaterialTheme
@@ -41,9 +37,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalView
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
@@ -101,7 +99,7 @@ private fun NightPage(content: @Composable () -> Unit, action: @Composable () ->
     Column(Modifier.fillMaxSize().safeDrawingPadding().padding(24.dp), horizontalAlignment = Alignment.CenterHorizontally) {
         Column(
             Modifier.weight(1f).widthIn(max = 480.dp).fillMaxWidth().verticalScroll(rememberScrollState()),
-            verticalArrangement = Arrangement.spacedBy(20.dp, Alignment.CenterVertically),
+            verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically),
         ) { content() }
         Spacer(Modifier.height(16.dp))
         Column(Modifier.widthIn(max = 480.dp), horizontalAlignment = Alignment.CenterHorizontally) { action() }
@@ -109,9 +107,10 @@ private fun NightPage(content: @Composable () -> Unit, action: @Composable () ->
 
 @Composable
 private fun Ready(model: AppModel, pet: Pet) = NightPage({
-    if (roomToSpare()) CalmBreath()
+    if (roomToSpare()) HandOnChest(pet.isCat)
     Text(stringResource(R.string.ready_title, pet.name), color = Night.text, style = MaterialTheme.typography.headlineMedium)
     Text(stringResource(R.string.ready_how), color = Night.text, style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Normal))
+    Text(stringResource(R.string.ready_hand), color = Night.quiet, style = MaterialTheme.typography.bodyLarge)
     Text(stringResource(R.string.ready_panting), color = Night.quiet, style = MaterialTheme.typography.bodyLarge)
     Choice(listOf(30, 60).map { it to stringResource(R.string.seconds, it) }, model.seconds) { model.chooseSeconds(it) }
     QuietButton(stringResource(R.string.not_now)) { model.back() }
@@ -119,12 +118,12 @@ private fun Ready(model: AppModel, pet: Pet) = NightPage({
     BigButton(stringResource(R.string.start)) { model.startCount() }
 })
 
-/** Shows what to look for: the chest rises, then falls, and that is one breath. */
+/** Shows what to do: a hand on the chest of a sleeping cat or dog, and the way it moves. The words below say the same. */
 @Composable
-private fun CalmBreath() {
-    val swell by rememberInfiniteTransition().animateFloat(0f, 1f, infiniteRepeatable(tween(1_700, easing = FastOutSlowInEasing), RepeatMode.Reverse))
-    Spacer(Modifier.size(128.dp).offset(x = (-8).dp).drawBehind { breathRing(swell, 1f) })
-}
+private fun HandOnChest(isCat: Boolean) = Image(
+    painterResource(if (isCat) R.drawable.breath_cat else R.drawable.breath_dog), null,
+    Modifier.fillMaxWidth().aspectRatio(2.25f).clip(RoundedCornerShape(20.dp)),
+)
 
 @Composable
 private fun Counting(model: AppModel, counter: Counter) {

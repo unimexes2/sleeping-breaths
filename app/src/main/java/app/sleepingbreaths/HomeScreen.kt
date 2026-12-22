@@ -22,6 +22,10 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButtonDefaults
+import androidx.compose.material3.IconToggleButton
+import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -33,6 +37,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.heading
@@ -71,6 +76,9 @@ fun HomeScreen(model: AppModel) {
                             label = { Text(other.name, Modifier.padding(vertical = 10.dp), style = MaterialTheme.typography.titleMedium) },
                         )
                     }
+                    if (nightIsAChoice(model)) IconToggleButton(model.night, model::chooseNight, colors = IconButtonDefaults.iconToggleButtonColors(checkedContentColor = LocalContentColor.current)) {
+                        Icon(painterResource(if (model.night) R.drawable.ic_sun else R.drawable.ic_moon), stringResource(R.string.night_mode))
+                    }
                     IconAction(R.drawable.ic_more, stringResource(R.string.more)) { model.open(Screen.More) }
                 }
             }
@@ -78,7 +86,7 @@ fun HomeScreen(model: AppModel) {
             if (latest == null) item {
                 if (roomToSpare()) Spacer(edge.padding(top = 24.dp).fillMaxWidth().height(200.dp).background(Night.sky, RoundedCornerShape(20.dp)).drawBehind { breathRing(0.5f, 1f) })
                 Text(stringResource(R.string.no_counts, pet.name), edge.padding(vertical = 32.dp), style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Normal))
-                TextButton({ model.open(Screen.EditReading(null)) }, Modifier.padding(horizontal = 12.dp)) { Text(stringResource(R.string.type_old_numbers)) }
+                TextButton({ model.open(Screen.EditReading(null)) }, Modifier.padding(horizontal = 12.dp)) { Text(stringResource(R.string.add_past)) }
             } else {
                 item { Latest(latest, pet.limit, edge.padding(top = 20.dp, bottom = 24.dp)) }
                 item {
@@ -92,7 +100,7 @@ fun HomeScreen(model: AppModel) {
                 item {
                     Row(Modifier.fillMaxWidth().padding(start = 24.dp, end = 12.dp, top = 16.dp), verticalAlignment = Alignment.CenterVertically) {
                         SectionTitle(stringResource(R.string.history), Modifier.weight(1f))
-                        TextButton({ model.open(Screen.EditReading(null)) }) { Text(stringResource(R.string.type_a_number)) }
+                        TextButton({ model.open(Screen.EditReading(null)) }) { Text(stringResource(R.string.add_past)) }
                     }
                 }
                 items(readings, key = { it.id }) { Entry(it, pet.limit) { model.open(Screen.EditReading(it)) } }

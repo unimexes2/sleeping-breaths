@@ -23,8 +23,8 @@
     <string name="dog_with_limit">Chó, giới hạn %1$d</string>
     <string name="count_breaths">Đếm nhịp thở</string>
     <string name="no_counts">Chưa có lần đếm nào. Hãy đợi %1$s ngủ, rồi chạm vào “Đếm nhịp thở”.</string>
-    <string name="type_old_numbers">Nhập các số trước đây</string>
-    <string name="type_a_number">Nhập một số</string>
+    <string name="add_past">Thêm lần đếm trước đây</string>
+    <string name="add_past_help">Dành cho lần đếm bạn làm mà không dùng ứng dụng này. Nhập số và chọn thời điểm bạn đã đếm.</string>
     <string name="breaths_a_minute">nhịp thở mỗi phút</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Hôm nay</string>
@@ -41,6 +41,7 @@
     </plurals>
     <string name="ready_title">%1$s đang ngủ phải không?</string>
     <string name="ready_how">Chạm vào màn hình mỗi khi lồng ngực nâng lên. Hít vào và thở ra tính là một nhịp.</string>
+    <string name="ready_hand">Nếu không làm thú cưng thức giấc, hãy đặt nhẹ tay lên ngực để cảm nhận từng nhịp thở.</string>
     <string name="ready_panting">Đừng đếm khi thú cưng đang thở hổn hển, kêu gừ gừ hoặc đang mơ. Hãy đợi đến khi nhịp thở êm.</string>
     <string name="seconds">%1$d giây</string>
     <string name="start">Bắt đầu</string>
@@ -96,6 +97,8 @@
     <string name="restore_failed">Không mở được tệp này. Không có gì thay đổi.</string>
     <string name="not_a_backup">Tệp này không phải bản sao lưu của Sleeping Breaths hoặc đã bị hỏng. Không có gì thay đổi.</string>
     <string name="backup_is_newer">Bản sao này được tạo bởi phiên bản ứng dụng mới hơn. Hãy cập nhật ứng dụng rồi thử lại.</string>
+    <string name="night_mode">Chế độ ban đêm</string>
+    <string name="night_mode_help">Giữ màn hình tối để ánh sáng không làm thú cưng thức giấc.</string>
     <string name="about">Giới thiệu</string>
     <string name="about_text">Miễn phí, không quảng cáo và không cần tài khoản, mãi mãi. Mã nguồn mở theo giấy phép MIT. Ứng dụng không truy cập Internet.</string>
     <string name="privacy">Chính sách quyền riêng tư</string>

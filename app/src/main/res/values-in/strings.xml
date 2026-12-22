@@ -23,8 +23,8 @@
     <string name="dog_with_limit">Anjing, batas %1$d</string>
     <string name="count_breaths">Hitung napas</string>
     <string name="no_counts">Belum ada hitungan. Tunggu sampai %1$s tidur, lalu ketuk “Hitung napas”.</string>
-    <string name="type_old_numbers">Masukkan angka sebelumnya</string>
-    <string name="type_a_number">Masukkan angka</string>
+    <string name="add_past">Tambah hitungan lama</string>
+    <string name="add_past_help">Untuk hitungan yang Anda lakukan tanpa aplikasi ini. Masukkan angkanya dan pilih kapan Anda menghitung.</string>
     <string name="breaths_a_minute">napas per menit</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Hari ini</string>
@@ -41,6 +41,7 @@
     </plurals>
     <string name="ready_title">Apakah %1$s sedang tidur?</string>
     <string name="ready_how">Ketuk layar setiap kali dada naik. Tarik dan embus napas dihitung satu napas.</string>
+    <string name="ready_hand">Jika tidak membuatnya terbangun, letakkan tangan dengan ringan di dadanya untuk merasakan setiap napas.</string>
     <string name="ready_panting">Jangan menghitung saat hewan Anda terengah-engah, mendengkur, atau bermimpi. Tunggu sampai napasnya tenang.</string>
     <string name="seconds">%1$d detik</string>
     <string name="start">Mulai</string>
@@ -96,6 +97,8 @@
     <string name="restore_failed">File ini tidak bisa dibuka. Tidak ada yang berubah.</string>
     <string name="not_a_backup">File ini bukan cadangan Sleeping Breaths atau rusak. Tidak ada yang berubah.</string>
     <string name="backup_is_newer">Cadangan ini dibuat oleh versi aplikasi yang lebih baru. Perbarui aplikasi, lalu coba lagi.</string>
+    <string name="night_mode">Mode malam</string>
+    <string name="night_mode_help">Menjaga layar tetap gelap agar cahaya tidak membangunkan hewan Anda.</string>
     <string name="about">Tentang</string>
     <string name="about_text">Gratis, tanpa iklan dan tanpa akun, selamanya. Kodenya terbuka dengan lisensi MIT. Aplikasi ini tidak punya akses internet.</string>
     <string name="privacy">Kebijakan privasi</string>

@@ -25,8 +25,8 @@
     <string name="dog_with_limit">Cachorro, limite %1$d</string>
     <string name="count_breaths">Contar respirações</string>
     <string name="no_counts">Nenhuma medição ainda. Espere %1$s dormir e toque em “Contar respirações”.</string>
-    <string name="type_old_numbers">Digitar números anteriores</string>
-    <string name="type_a_number">Digitar um número</string>
+    <string name="add_past">Adicionar medição anterior</string>
+    <string name="add_past_help">Para uma medição feita sem este app. Digite o número e escolha quando você contou.</string>
     <string name="breaths_a_minute">respirações por minuto</string>
     <string name="day_at_time">%1$s, %2$s</string>
     <string name="today">Hoje</string>
@@ -45,6 +45,7 @@
     </plurals>
     <string name="ready_title">%1$s está dormindo?</string>
     <string name="ready_how">Toque na tela cada vez que o peito subir. Inspirar e expirar conta como uma só respiração.</string>
+    <string name="ready_hand">Se isso não o acordar, apoie a mão de leve no peito para sentir cada respiração.</string>
     <string name="ready_panting">Não conte se o seu pet estiver ofegante, ronronando ou sonhando. Espere a respiração ficar calma.</string>
     <string name="seconds">%1$d segundos</string>
     <string name="start">Iniciar</string>
@@ -106,6 +107,8 @@
     <string name="restore_failed">Não foi possível abrir este arquivo. Nada mudou.</string>
     <string name="not_a_backup">Este arquivo não é um backup do Sleeping Breaths ou está danificado. Nada mudou.</string>
     <string name="backup_is_newer">Este backup foi feito por uma versão mais nova do app. Atualize o app e tente de novo.</string>
+    <string name="night_mode">Modo noturno</string>
+    <string name="night_mode_help">Mantém a tela escura para que a luz não acorde seu animal.</string>
     <string name="about">Sobre</string>
     <string name="about_text">Grátis, sem anúncios e sem conta, para sempre. O código é aberto, com licença MIT. O app não tem acesso à internet.</string>
     <string name="privacy">Política de privacidade</string>

@@ -23,8 +23,8 @@
     <string name="dog_with_limit">犬、上限%1$d</string>
     <string name="count_breaths">呼吸を数える</string>
     <string name="no_counts">まだ記録がありません。%1$sが眠るのを待ってから「呼吸を数える」をタップしてください。</string>
-    <string name="type_old_numbers">以前の数値を入力</string>
-    <string name="type_a_number">数値を入力</string>
+    <string name="add_past">以前の記録を追加</string>
+    <string name="add_past_help">このアプリを使わずに数えた記録用です。数値を入力し、数えた日時を選んでください。</string>
     <string name="breaths_a_minute">回／分</string>
     <string name="day_at_time">%1$s %2$s</string>
     <string name="today">今日</string>
@@ -41,6 +41,7 @@
     </plurals>
     <string name="ready_title">%1$sは眠っていますか？</string>
     <string name="ready_how">胸がふくらむたびに画面をタップしてください。吸って吐くまでを1回と数えます。</string>
+    <string name="ready_hand">起こさないようなら、胸にそっと手を当てると呼吸を感じ取れます。</string>
     <string name="ready_panting">ハアハアしている時、のどを鳴らしている時、夢を見ている時は数えないでください。呼吸が落ち着くまで待ちましょう。</string>
     <string name="seconds">%1$d秒</string>
     <string name="start">スタート</string>
@@ -96,6 +97,8 @@
     <string name="restore_failed">このファイルを開けませんでした。何も変更していません。</string>
     <string name="not_a_backup">このファイルはSleeping Breathsのバックアップではないか、壊れています。何も変更していません。</string>
     <string name="backup_is_newer">このバックアップは新しいバージョンのアプリで作成されています。アプリを更新してから、もう一度お試しください。</string>
+    <string name="night_mode">夜間モード</string>
+    <string name="night_mode_help">画面を暗く保ち、光でペットを起こさないようにします。</string>
     <string name="about">このアプリについて</string>
     <string name="about_text">ずっと無料で、広告もアカウントもありません。コードはMITライセンスで公開しています。アプリはインターネットに接続しません。</string>
     <string name="privacy">プライバシー ポリシー</string>

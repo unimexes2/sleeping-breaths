@@ -28,8 +28,8 @@
     <string name="dog_with_limit">كلب، الحد %1$d</string>
     <string name="count_breaths">عدّ الأنفاس</string>
     <string name="no_counts">لا توجد قياسات بعد. انتظر حتى ينام حيوانك %1$s، ثم اضغط على «عدّ الأنفاس».</string>
-    <string name="type_old_numbers">إدخال أرقام سابقة</string>
-    <string name="type_a_number">إدخال رقم</string>
+    <string name="add_past">إضافة قياس سابق</string>
+    <string name="add_past_help">لقياس أجريته بدون هذا التطبيق. أدخل الرقم واختر وقت العدّ.</string>
     <string name="breaths_a_minute">نفَس في الدقيقة</string>
     <string name="day_at_time">%1$s، %2$s</string>
     <string name="today">اليوم</string>
@@ -51,6 +51,7 @@
     </plurals>
     <string name="ready_title">هل حيوانك %1$s نائم؟</string>
     <string name="ready_how">المس الشاشة كلما ارتفع الصدر. الشهيق والزفير معًا يُعدّان نفَسًا واحدًا.</string>
+    <string name="ready_hand">إن لم يوقظه ذلك، فضع يدك برفق على صدره لتشعر بكل نفَس.</string>
     <string name="ready_panting">لا تعدّ إذا كان حيوانك يلهث أو يخرخر أو يحلم. انتظر حتى يهدأ تنفسه.</string>
     <string name="seconds">%1$d ثانية</string>
     <string name="start">ابدأ</string>
@@ -121,6 +122,8 @@
     <string name="restore_failed">تعذّر فتح هذا الملف. لم يتغير شيء.</string>
     <string name="not_a_backup">هذا الملف ليس نسخة احتياطية من Sleeping Breaths أو أنه تالف. لم يتغير شيء.</string>
     <string name="backup_is_newer">أُنشئت هذه النسخة بإصدار أحدث من التطبيق. حدّث التطبيق ثم حاول مرة أخرى.</string>
+    <string name="night_mode">الوضع الليلي</string>
+    <string name="night_mode_help">يُبقي الشاشة داكنة حتى لا يوقظ الضوء حيوانك.</string>
     <string name="about">حول التطبيق</string>
     <string name="about_text">مجاني، بلا إعلانات وبلا حساب، إلى الأبد. الشيفرة مفتوحة بموجب رخصة MIT. لا يملك التطبيق وصولًا إلى الإنترنت.</string>
     <string name="privacy">سياسة الخصوصية</string>
