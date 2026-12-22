@@ -7,7 +7,8 @@ import android.database.sqlite.SQLiteDatabase
 import android.database.sqlite.SQLiteOpenHelper
 import java.util.UUID
 
-data class Pet(val name: String, val isCat: Boolean, val limit: Int = USUAL_LIMIT, val id: String = newId())
+/** [isFemale] is null until someone says: pets saved before version 1.0.3 were never asked. */
+data class Pet(val name: String, val isCat: Boolean, val limit: Int = USUAL_LIMIT, val isFemale: Boolean? = null, val id: String = newId())
 
 /** [breaths] and [seconds] are null when the number was typed in instead of counted. */
 data class Reading(
@@ -25,24 +26,26 @@ fun newId(): String = UUID.randomUUID().toString()
  * Every record lives here. Rule for future versions: onUpgrade may add tables and columns,
  * and must never drop or empty one. People rely on years of history.
  */
-class Store(context: Context) : SQLiteOpenHelper(context, "breaths.db", null, 1) {
+class Store(context: Context) : SQLiteOpenHelper(context, "breaths.db", null, 2) {
     init {
         // Keeps everything in one file, so Android's own backup can't copy half of it.
         setWriteAheadLoggingEnabled(false)
     }
 
     override fun onCreate(db: SQLiteDatabase) {
-        db.execSQL("CREATE TABLE pet(id TEXT PRIMARY KEY NOT NULL, name TEXT NOT NULL, is_cat INTEGER NOT NULL, rate_limit INTEGER NOT NULL)")
+        db.execSQL("CREATE TABLE pet(id TEXT PRIMARY KEY NOT NULL, name TEXT NOT NULL, is_cat INTEGER NOT NULL, rate_limit INTEGER NOT NULL, is_female INTEGER)")
         db.execSQL("CREATE TABLE reading(id TEXT PRIMARY KEY NOT NULL, pet TEXT NOT NULL REFERENCES pet(id), at INTEGER NOT NULL, per_minute INTEGER NOT NULL, breaths INTEGER, seconds INTEGER)")
         db.execSQL("CREATE INDEX reading_by_pet ON reading(pet, at)")
     }
 
     override fun onConfigure(db: SQLiteDatabase) = db.setForeignKeyConstraintsEnabled(true)
 
-    override fun onUpgrade(db: SQLiteDatabase, from: Int, to: Int) = Unit
+    override fun onUpgrade(db: SQLiteDatabase, from: Int, to: Int) {
+        if (from < 2) db.execSQL("ALTER TABLE pet ADD COLUMN is_female INTEGER")
+    }
 
-    fun pets(): List<Pet> = readableDatabase.rawQuery("SELECT name, is_cat, rate_limit, id FROM pet ORDER BY rowid", null)
-        .rows { Pet(getString(0), getInt(1) == 1, getInt(2), getString(3)) }
+    fun pets(): List<Pet> = readableDatabase.rawQuery("SELECT name, is_cat, rate_limit, is_female, id FROM pet ORDER BY rowid", null)
+        .rows { Pet(getString(0), getInt(1) == 1, getInt(2), intOrNull(3)?.let { it == 1 }, getString(4)) }
 
     /** Newest first. */
     fun readings(petId: String): List<Reading> =
@@ -74,7 +77,7 @@ class Store(context: Context) : SQLiteOpenHelper(context, "breaths.db", null, 1)
     fun everything() = pets().let { pets -> Backup(pets, pets.flatMap { readings(it.id) }) }
 
     private fun Pet.values() = ContentValues().apply {
-        put("id", id); put("name", name); put("is_cat", if (isCat) 1 else 0); put("rate_limit", limit)
+        put("id", id); put("name", name); put("is_cat", if (isCat) 1 else 0); put("rate_limit", limit); put("is_female", isFemale?.let { if (it) 1 else 0 })
     }
 
     private fun Reading.values() = ContentValues().apply {

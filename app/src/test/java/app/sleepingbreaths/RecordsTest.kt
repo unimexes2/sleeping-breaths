@@ -23,7 +23,7 @@ import java.io.File
 class RecordsTest {
     private val app = ApplicationProvider.getApplicationContext<Application>()
     private val cat = Pet("Minou", isCat = true)
-    private val dog = Pet("Rex", isCat = false, limit = 35)
+    private val dog = Pet("Rex", isCat = false, limit = 35, isFemale = false)
 
     private fun <T> store(work: Store.() -> T) = Store(app).use(work)
 
@@ -118,8 +118,8 @@ class RecordsTest {
     @Test
     fun editingAPetKeepsItsCounts() {
         val reading = Reading(cat.id, 5_000, 24)
-        store { save(cat); save(reading); save(cat.copy(name = "Minette", limit = 28)) }
-        assertEquals("Minette", store { pets() }.single().name)
+        store { save(cat); save(reading); save(cat.copy(name = "Minette", limit = 28, isFemale = true)) }
+        assertEquals(cat.copy(name = "Minette", limit = 28, isFemale = true), store { pets() }.single())
         assertEquals(listOf(reading), store { readings(cat.id) })
     }
 
@@ -143,12 +143,40 @@ class RecordsTest {
         assertEquals(listOf(reading), store { readings(cat.id) })
     }
 
+    /** The tables exactly as versions 1.0.0 to 1.0.2 made them. */
+    @Test
+    fun recordsFromTheFirstVersionsSurviveTheUpdate() {
+        app.openOrCreateDatabase("breaths.db", Context.MODE_PRIVATE, null).use { db ->
+            db.execSQL("CREATE TABLE pet(id TEXT PRIMARY KEY NOT NULL, name TEXT NOT NULL, is_cat INTEGER NOT NULL, rate_limit INTEGER NOT NULL)")
+            db.execSQL("CREATE TABLE reading(id TEXT PRIMARY KEY NOT NULL, pet TEXT NOT NULL REFERENCES pet(id), at INTEGER NOT NULL, per_minute INTEGER NOT NULL, breaths INTEGER, seconds INTEGER)")
+            db.execSQL("CREATE INDEX reading_by_pet ON reading(pet, at)")
+            db.execSQL("INSERT INTO pet VALUES('a', 'Minou', 1, 28), ('b', 'Rex', 0, 35)")
+            db.execSQL("INSERT INTO reading VALUES('r1', 'a', 5000, 24, 12, 30), ('r2', 'b', 9000, 41, NULL, NULL)")
+            db.version = 1
+        }
+        val old = Backup(
+            listOf(Pet("Minou", true, 28, null, "a"), Pet("Rex", false, 35, null, "b")),
+            listOf(Reading("a", 5_000, 24, 12, 30, "r1"), Reading("b", 9_000, 41, null, null, "r2")),
+        )
+        assertEquals(old, store { everything() })
+        store { save(old.pets[0].copy(isFemale = true)) }
+        assertEquals(listOf(true, null), store { pets() }.map { it.isFemale })
+        assertEquals(old.readings, store { everything() }.readings)
+    }
+
     // --- Backup ---
 
     private val full = Backup(listOf(cat, dog), listOf(Reading(cat.id, 1_700_000_000_123, 24, 12, 30), Reading(dog.id, 1_700_000_500_000, 41)))
 
     @Test
     fun aBackupComesBackExactly() = assertEquals(full, Backup.read(full.write()))
+
+    @Test
+    fun aBackupFromBeforeSexWasAskedStillOpens() {
+        val old = full.write().lines().filterNot { "\"sex\"" in it }.joinToString("\n")
+        assertTrue(old != full.write())
+        assertEquals(listOf(cat, dog.copy(isFemale = null)), Backup.read(old).pets)
+    }
 
     @Test
     fun restoringOnANewPhoneBringsEverythingBack() {

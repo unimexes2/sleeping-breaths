@@ -7,6 +7,8 @@
     <string name="pet_name">Naam van je huisdier</string>
     <string name="cat">Kat</string>
     <string name="dog">Hond</string>
+    <string name="female">Vrouwtje</string>
+    <string name="male">Mannetje</string>
     <string name="name_missing">Vul de naam van je huisdier in.</string>
     <string name="kind_missing">Kies kat of hond.</string>
     <string name="limit_label">Grens, in ademhalingen per minuut</string>
@@ -20,8 +22,7 @@
         <item quantity="one">%1$d meting wordt ook verwijderd. Dit kan niet ongedaan worden gemaakt.</item>
         <item quantity="other">%1$d metingen worden ook verwijderd. Dit kan niet ongedaan worden gemaakt.</item>
     </plurals>
-    <string name="cat_with_limit">Kat, grens %1$d</string>
-    <string name="dog_with_limit">Hond, grens %1$d</string>
+    <string name="limit_short">grens %1$d</string>
     <string name="count_breaths">Ademhalingen tellen</string>
     <string name="no_counts">Nog niets geteld. Wacht tot %1$s slaapt en tik dan op ‘Ademhalingen tellen’.</string>
     <string name="add_past">Eerdere meting toevoegen</string>

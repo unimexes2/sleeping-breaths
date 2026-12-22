@@ -7,6 +7,8 @@
     <string name="pet_name">寵物的名字</string>
     <string name="cat">貓</string>
     <string name="dog">狗</string>
+    <string name="female">母</string>
+    <string name="male">公</string>
     <string name="name_missing">請輸入寵物的名字。</string>
     <string name="kind_missing">請選擇貓或狗。</string>
     <string name="limit_label">上限（每分鐘呼吸次數）</string>
@@ -19,8 +21,7 @@
     <plurals name="delete_pet_text">
         <item quantity="other">也會刪除 %1$d 筆記錄，而且無法復原。</item>
     </plurals>
-    <string name="cat_with_limit">貓，上限 %1$d</string>
-    <string name="dog_with_limit">狗，上限 %1$d</string>
+    <string name="limit_short">上限 %1$d</string>
     <string name="count_breaths">數呼吸</string>
     <string name="no_counts">還沒有記錄。等%1$s睡著後，輕觸「數呼吸」。</string>
     <string name="add_past">新增以前的記錄</string>

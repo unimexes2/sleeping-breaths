@@ -9,6 +9,8 @@
     <string name="pet_name">Your pet\'s name</string>
     <string name="cat">Cat</string>
     <string name="dog">Dog</string>
+    <string name="female">Female</string>
+    <string name="male">Male</string>
     <string name="name_missing">Type your pet\'s name.</string>
     <string name="kind_missing">Choose cat or dog.</string>
     <string name="limit_label">Limit, in breaths a minute</string>
@@ -22,8 +24,7 @@
         <item quantity="one">%1$d count will be deleted too. This can\'t be undone.</item>
         <item quantity="other">%1$d counts will be deleted too. This can\'t be undone.</item>
     </plurals>
-    <string name="cat_with_limit">Cat, limit %1$d</string>
-    <string name="dog_with_limit">Dog, limit %1$d</string>
+    <string name="limit_short">limit %1$d</string>
 
     <!-- Home -->
     <string name="count_breaths">Count breaths</string>

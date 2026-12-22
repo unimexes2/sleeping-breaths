@@ -7,6 +7,8 @@
     <string name="pet_name">Name Ihres Tieres</string>
     <string name="cat">Katze</string>
     <string name="dog">Hund</string>
+    <string name="female">Weiblich</string>
+    <string name="male">Männlich</string>
     <string name="name_missing">Geben Sie den Namen Ihres Tieres ein.</string>
     <string name="kind_missing">Wählen Sie Katze oder Hund.</string>
     <string name="limit_label">Grenzwert, Atemzüge pro Minute</string>
@@ -20,8 +22,7 @@
         <item quantity="one">%1$d Messung wird ebenfalls gelöscht. Das lässt sich nicht rückgängig machen.</item>
         <item quantity="other">%1$d Messungen werden ebenfalls gelöscht. Das lässt sich nicht rückgängig machen.</item>
     </plurals>
-    <string name="cat_with_limit">Katze, Grenzwert %1$d</string>
-    <string name="dog_with_limit">Hund, Grenzwert %1$d</string>
+    <string name="limit_short">Grenzwert %1$d</string>
     <string name="count_breaths">Atemzüge zählen</string>
     <string name="no_counts">Noch keine Messungen. Warten Sie, bis %1$s schläft, und tippen Sie dann auf „Atemzüge zählen“.</string>
     <string name="add_past">Frühere Messung eintragen</string>

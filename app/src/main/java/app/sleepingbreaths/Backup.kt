@@ -19,6 +19,7 @@ data class Backup(val pets: List<Pet>, val readings: List<Reading>) {
         .put("pets", JSONArray(pets.map { pet ->
             JSONObject()
                 .put("id", pet.id).put("name", pet.name).put("kind", if (pet.isCat) "cat" else "dog").put("limit", pet.limit)
+                .putOpt("sex", pet.isFemale?.let { if (it) "female" else "male" })
                 .put("counts", JSONArray(readings.filter { it.petId == pet.id }.map { r ->
                     JSONObject().put("id", r.id).put("at", Instant.ofEpochMilli(r.at).toString())
                         .put("breathsPerMinute", r.perMinute).putOpt("breaths", r.breaths).putOpt("seconds", r.seconds)
@@ -39,7 +40,13 @@ data class Backup(val pets: List<Pet>, val readings: List<Reading>) {
                 val pets = ArrayList<Pet>()
                 val readings = ArrayList<Reading>()
                 for (p in root.getJSONArray("pets").objects()) {
-                    val pet = Pet(p.getString("name"), p.getString("kind") == "cat", p.getInt("limit").also { require(it in POSSIBLE_LIMITS) }, p.getString("id"))
+                    val pet = Pet(
+                        name = p.getString("name"),
+                        isCat = p.getString("kind") == "cat",
+                        limit = p.getInt("limit").also { require(it in POSSIBLE_LIMITS) },
+                        isFemale = when (p.optString("sex")) { "female" -> true; "male" -> false; else -> null },
+                        id = p.getString("id"),
+                    )
                     pets += pet
                     for (r in p.getJSONArray("counts").objects()) readings += Reading(
                         petId = pet.id,

@@ -7,6 +7,8 @@
     <string name="pet_name">Nama hewan Anda</string>
     <string name="cat">Kucing</string>
     <string name="dog">Anjing</string>
+    <string name="female">Betina</string>
+    <string name="male">Jantan</string>
     <string name="name_missing">Ketik nama hewan Anda.</string>
     <string name="kind_missing">Pilih kucing atau anjing.</string>
     <string name="limit_label">Batas, dalam napas per menit</string>
@@ -19,8 +21,7 @@
     <plurals name="delete_pet_text">
         <item quantity="other">%1$d hitungan juga akan dihapus. Ini tidak bisa dibatalkan.</item>
     </plurals>
-    <string name="cat_with_limit">Kucing, batas %1$d</string>
-    <string name="dog_with_limit">Anjing, batas %1$d</string>
+    <string name="limit_short">batas %1$d</string>
     <string name="count_breaths">Hitung napas</string>
     <string name="no_counts">Belum ada hitungan. Tunggu sampai %1$s tidur, lalu ketuk “Hitung napas”.</string>
     <string name="add_past">Tambah hitungan lama</string>

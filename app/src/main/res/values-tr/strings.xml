@@ -7,6 +7,8 @@
     <string name="pet_name">Hayvanınızın adı</string>
     <string name="cat">Kedi</string>
     <string name="dog">Köpek</string>
+    <string name="female">Dişi</string>
+    <string name="male">Erkek</string>
     <string name="name_missing">Hayvanınızın adını yazın.</string>
     <string name="kind_missing">Kedi veya köpek seçin.</string>
     <string name="limit_label">Sınır, dakikadaki nefes sayısı</string>
@@ -20,8 +22,7 @@
         <item quantity="one">%1$d ölçüm de silinecek. Bu geri alınamaz.</item>
         <item quantity="other">%1$d ölçüm de silinecek. Bu geri alınamaz.</item>
     </plurals>
-    <string name="cat_with_limit">Kedi, sınır %1$d</string>
-    <string name="dog_with_limit">Köpek, sınır %1$d</string>
+    <string name="limit_short">sınır %1$d</string>
     <string name="count_breaths">Nefesleri say</string>
     <string name="no_counts">Henüz ölçüm yok. %1$s uyuyana kadar bekleyin, sonra “Nefesleri say” düğmesine dokunun.</string>
     <string name="add_past">Önceki ölçümü ekle</string>

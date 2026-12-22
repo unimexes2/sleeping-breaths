@@ -8,6 +8,8 @@
     <string name="pet_name">Le nom de votre animal</string>
     <string name="cat">Chat</string>
     <string name="dog">Chien</string>
+    <string name="female">Femelle</string>
+    <string name="male">Mâle</string>
     <string name="name_missing">Entrez le nom de votre animal.</string>
     <string name="kind_missing">Choisissez chat ou chien.</string>
     <string name="limit_label">Limite, en respirations par minute</string>
@@ -22,8 +24,7 @@
         <item quantity="many">%1$d mesures seront aussi supprimées. C\'est définitif.</item>
         <item quantity="other">%1$d mesures seront aussi supprimées. C\'est définitif.</item>
     </plurals>
-    <string name="cat_with_limit">Chat, limite %1$d</string>
-    <string name="dog_with_limit">Chien, limite %1$d</string>
+    <string name="limit_short">limite %1$d</string>
 
     <string name="count_breaths">Compter les respirations</string>
     <string name="no_counts">Aucune mesure pour l\'instant. Attendez que %1$s dorme, puis touchez «\u00A0Compter les respirations\u00A0».</string>

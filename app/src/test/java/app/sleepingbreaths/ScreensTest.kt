@@ -13,7 +13,10 @@ import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.platform.UriHandler
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.SemanticsActions
+import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.isDialog
 import androidx.compose.ui.test.isRoot
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
@@ -72,7 +75,10 @@ class ScreensTest {
         picture("1b-missing")
         compose.onAllNodes(hasSetTextAction()).onFirst().performTextInput("Minou")
         compose.onNodeWithText("Cat").performClick()
+        compose.onNodeWithText("Female").performClick()
+        picture("1c-filled")
         compose.onNodeWithText("Begin").performClick()
+        assertEquals(true, model.pets.single().isFemale)
         picture("2-empty")
         compose.onNodeWithText("Count breaths").performClick()
         picture("3-ready")
@@ -263,6 +269,30 @@ class ScreensTest {
         compose.setContent { App(model) }
         model.open(Screen.Count)
         picture("26-ready-dog")
+    }
+
+    @Test
+    fun aPetCanBeDeletedFromTheList() {
+        fill(*month)
+        val model = AppModel(app)
+        model.save(Pet("Rex", false, 35, isFemale = false))
+        model.save(cat.copy(isFemale = true))
+        compose.setContent { App(model) }
+        model.open(Screen.More)
+        compose.onNodeWithText("Cat · Female · limit 30").assertExists()
+        picture("31-pets")
+        compose.onNodeWithContentDescription("Delete Minou").performClick()
+        compose.onNodeWithText("28 counts will be deleted too. This can't be undone.").assertExists()
+        compose.onNode(isDialog()).captureRoboImage("build/screens/32-ask.png")
+        compose.onNodeWithText("Keep").performClick()
+        assertEquals(2, model.pets.size)
+        compose.onNodeWithContentDescription("Delete Minou").performClick()
+        compose.onNode(hasText("Delete") and hasAnyAncestor(isDialog())).performClick()
+        assertEquals(listOf("Rex"), model.pets.map { it.name })
+        assertEquals("Rex", model.pet?.name)
+        compose.onNodeWithText("Minou").assertDoesNotExist()
+        compose.onNodeWithText("Rex").performClick()
+        picture("33-edit")
     }
 
     @Test

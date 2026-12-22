@@ -7,6 +7,8 @@
     <string name="pet_name">Кличка питомца</string>
     <string name="cat">Кошка</string>
     <string name="dog">Собака</string>
+    <string name="female">Девочка</string>
+    <string name="male">Мальчик</string>
     <string name="name_missing">Введите кличку питомца.</string>
     <string name="kind_missing">Выберите: кошка или собака.</string>
     <string name="limit_label">Предел, вдохов в минуту</string>
@@ -22,8 +24,7 @@
         <item quantity="many">Также будут удалены %1$d замеров. Это нельзя отменить.</item>
         <item quantity="other">Также будут удалены %1$d замера. Это нельзя отменить.</item>
     </plurals>
-    <string name="cat_with_limit">Кошка, предел %1$d</string>
-    <string name="dog_with_limit">Собака, предел %1$d</string>
+    <string name="limit_short">предел %1$d</string>
     <string name="count_breaths">Посчитать вдохи</string>
     <string name="no_counts">Замеров пока нет. Подождите, пока %1$s уснёт, и нажмите «Посчитать вдохи».</string>
     <string name="add_past">Добавить прошлый замер</string>

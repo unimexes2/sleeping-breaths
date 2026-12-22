@@ -7,6 +7,8 @@
     <string name="pet_name">ペットの名前</string>
     <string name="cat">猫</string>
     <string name="dog">犬</string>
+    <string name="female">メス</string>
+    <string name="male">オス</string>
     <string name="name_missing">ペットの名前を入力してください。</string>
     <string name="kind_missing">猫か犬を選んでください。</string>
     <string name="limit_label">上限（1分あたりの呼吸数）</string>
@@ -19,8 +21,7 @@
     <plurals name="delete_pet_text">
         <item quantity="other">%1$d件の記録も削除されます。元に戻せません。</item>
     </plurals>
-    <string name="cat_with_limit">猫、上限%1$d</string>
-    <string name="dog_with_limit">犬、上限%1$d</string>
+    <string name="limit_short">上限%1$d</string>
     <string name="count_breaths">呼吸を数える</string>
     <string name="no_counts">まだ記録がありません。%1$sが眠るのを待ってから「呼吸を数える」をタップしてください。</string>
     <string name="add_past">以前の記録を追加</string>

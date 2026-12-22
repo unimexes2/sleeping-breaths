@@ -13,6 +13,7 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
@@ -22,6 +23,7 @@ import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.selection.toggleable
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -45,6 +47,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalUriHandler
@@ -52,6 +55,8 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardCapitalization
 import androidx.compose.ui.text.input.KeyboardType
@@ -72,22 +77,26 @@ fun PetScreen(model: AppModel, pet: Pet?) = Page(stringResource(if (pet == null)
     var asking by remember { mutableStateOf(false) }
     PetForm(pet, R.string.save) { model.save(it); model.back() }
     if (pet != null) DeleteButton(stringResource(R.string.delete_pet, pet.name)) { asking = true }
-    if (asking && pet != null) {
-        val count = remember { model.countsOf(pet) }
-        AlertDialog(
-            onDismissRequest = { asking = false },
-            title = { Text(stringResource(R.string.delete_pet_title, pet.name)) },
-            text = { Text(pluralStringResource(R.plurals.delete_pet_text, count, count)) },
-            confirmButton = { TextButton({ asking = false; model.delete(pet); model.back() }) { Text(stringResource(R.string.delete), color = MaterialTheme.colorScheme.error) } },
-            dismissButton = { TextButton({ asking = false }) { Text(stringResource(R.string.keep)) } },
-        )
-    }
+    if (asking && pet != null) AskToDelete(model, pet, onKeep = { asking = false }) { asking = false; model.back() }
+}
+
+@Composable
+private fun AskToDelete(model: AppModel, pet: Pet, onKeep: () -> Unit, onDeleted: () -> Unit) {
+    val count = remember(pet.id) { model.countsOf(pet) }
+    AlertDialog(
+        onDismissRequest = onKeep,
+        title = { Text(stringResource(R.string.delete_pet_title, pet.name)) },
+        text = { Text(pluralStringResource(R.plurals.delete_pet_text, count, count)) },
+        confirmButton = { TextButton({ model.delete(pet); onDeleted() }) { Text(stringResource(R.string.delete), color = MaterialTheme.colorScheme.error) } },
+        dismissButton = { TextButton(onKeep) { Text(stringResource(R.string.keep)) } },
+    )
 }
 
 @Composable
 private fun PetForm(pet: Pet?, button: Int, onSave: (Pet) -> Unit) = Column {
     var name by rememberSaveable { mutableStateOf(pet?.name.orEmpty()) }
     var isCat by rememberSaveable { mutableStateOf(pet?.isCat) }
+    var isFemale by rememberSaveable { mutableStateOf(pet?.isFemale) }
     val limitNow = numberText(pet?.limit ?: USUAL_LIMIT)
     var limit by rememberSaveable { mutableStateOf(limitNow) }
     val limitNumber = limit.toIntOrNull()?.takeIf { it in POSSIBLE_LIMITS }
@@ -102,6 +111,7 @@ private fun PetForm(pet: Pet?, button: Int, onSave: (Pet) -> Unit) = Column {
     )
     Choice(listOf(true to stringResource(R.string.cat), false to stringResource(R.string.dog)), isCat, Modifier.padding(top = 12.dp), wrong = asked && isCat == null) { isCat = it }
     if (asked && isCat == null) Text(stringResource(R.string.kind_missing), Modifier.padding(start = 16.dp, top = 4.dp), color = MaterialTheme.colorScheme.error, style = MaterialTheme.typography.bodySmall)
+    Choice(listOf(true to stringResource(R.string.female), false to stringResource(R.string.male)), isFemale, Modifier.padding(top = 12.dp)) { isFemale = it }
     Spacer(Modifier.height(12.dp))
     OutlinedTextField(
         limit, { limit = it.filter(Char::isDigit).take(3) }, Modifier.fillMaxWidth(), singleLine = true, shape = FieldShape,
@@ -115,7 +125,7 @@ private fun PetForm(pet: Pet?, button: Int, onSave: (Pet) -> Unit) = Column {
         asked = true
         val kind = isCat
         if (name.isBlank() || kind == null || limitNumber == null) return@BigButton
-        val saved = Pet(name.trim(), kind, limitNumber)
+        val saved = Pet(name.trim(), kind, limitNumber, isFemale)
         onSave(if (pet == null) saved else saved.copy(id = pet.id))
     }
 }
@@ -178,15 +188,18 @@ private const val PRIVACY = "https://unimexes2.github.io/sleeping-breaths/privac
 
 @Composable
 fun MoreScreen(model: AppModel) = Page(stringResource(R.string.more), model::back) {
+    var asking by remember { mutableStateOf<Pet?>(null) }
+    asking?.let { AskToDelete(model, it, onKeep = { asking = null }) { asking = null } }
     Card {
         SectionTitle(stringResource(R.string.pets))
         for (pet in model.pets) {
-            Row(Modifier.fillMaxWidth().clickable(role = Role.Button) { model.open(Screen.EditPet(pet)) }.padding(vertical = 12.dp), verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) {
-                    Text(pet.name, style = MaterialTheme.typography.titleLarge)
-                    Text(stringResource(if (pet.isCat) R.string.cat_with_limit else R.string.dog_with_limit, pet.limit), color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium)
-                }
-                Text(stringResource(R.string.change), Modifier.padding(start = 12.dp), color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.labelLarge)
+            Column(Modifier.fillMaxWidth().clickable(role = Role.Button) { model.open(Screen.EditPet(pet)) }.padding(top = 12.dp)) {
+                Text(pet.name, style = MaterialTheme.typography.titleLarge)
+                Text(petDetails(pet), color = MaterialTheme.colorScheme.onSurfaceVariant, style = MaterialTheme.typography.bodyMedium)
+            }
+            FlowRow(Modifier.padding(bottom = 4.dp), horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+                TextAction(stringResource(R.string.change), MaterialTheme.colorScheme.primary) { model.open(Screen.EditPet(pet)) }
+                TextAction(stringResource(R.string.delete), MaterialTheme.colorScheme.error, spoken = stringResource(R.string.delete_pet, pet.name)) { asking = pet }
             }
             HorizontalDivider()
         }
@@ -229,6 +242,21 @@ fun MoreScreen(model: AppModel) = Page(stringResource(R.string.more), model::bac
     )
     Text(stringResource(R.string.dedication), Modifier.padding(top = 16.dp, bottom = 32.dp), style = MaterialTheme.typography.titleMedium)
 }
+
+/** A TextButton centres short words, which would leave them out of line with the name above. */
+@Composable
+private fun TextAction(text: String, color: Color, spoken: String = text, onClick: () -> Unit) =
+    Box(Modifier.clickable(role = Role.Button, onClick = onClick).sizeIn(minWidth = 48.dp, minHeight = 48.dp).semantics { contentDescription = spoken }, contentAlignment = Alignment.CenterStart) {
+        Text(text, color = color, style = MaterialTheme.typography.labelLarge)
+    }
+
+/** "Cat · Female · limit 30" */
+@Composable
+private fun petDetails(pet: Pet) = listOfNotNull(
+    stringResource(if (pet.isCat) R.string.cat else R.string.dog),
+    pet.isFemale?.let { stringResource(if (it) R.string.female else R.string.male) },
+    stringResource(R.string.limit_short, pet.limit),
+).joinToString(" · ")
 
 @Composable
 fun backupState(model: AppModel): String = model.lastBackup?.let { stringResource(R.string.last_backup, dayText(it)) } ?: stringResource(R.string.never_backed_up)

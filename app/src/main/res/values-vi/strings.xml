@@ -7,6 +7,8 @@
     <string name="pet_name">Tên thú cưng của bạn</string>
     <string name="cat">Mèo</string>
     <string name="dog">Chó</string>
+    <string name="female">Cái</string>
+    <string name="male">Đực</string>
     <string name="name_missing">Nhập tên thú cưng của bạn.</string>
     <string name="kind_missing">Chọn mèo hoặc chó.</string>
     <string name="limit_label">Giới hạn, số nhịp thở mỗi phút</string>
@@ -19,8 +21,7 @@
     <plurals name="delete_pet_text">
         <item quantity="other">%1$d lần đếm cũng sẽ bị xóa. Không thể hoàn tác.</item>
     </plurals>
-    <string name="cat_with_limit">Mèo, giới hạn %1$d</string>
-    <string name="dog_with_limit">Chó, giới hạn %1$d</string>
+    <string name="limit_short">giới hạn %1$d</string>
     <string name="count_breaths">Đếm nhịp thở</string>
     <string name="no_counts">Chưa có lần đếm nào. Hãy đợi %1$s ngủ, rồi chạm vào “Đếm nhịp thở”.</string>
     <string name="add_past">Thêm lần đếm trước đây</string>

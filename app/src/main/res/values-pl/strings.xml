@@ -7,6 +7,8 @@
     <string name="pet_name">Imię zwierzęcia</string>
     <string name="cat">Kot</string>
     <string name="dog">Pies</string>
+    <string name="female">Samica</string>
+    <string name="male">Samiec</string>
     <string name="name_missing">Wpisz imię zwierzęcia.</string>
     <string name="kind_missing">Wybierz kota lub psa.</string>
     <string name="limit_label">Limit, w oddechach na minutę</string>
@@ -22,8 +24,7 @@
         <item quantity="many">Usunięte zostanie też %1$d pomiarów. Tego nie można cofnąć.</item>
         <item quantity="other">Usunięte zostanie też %1$d pomiaru. Tego nie można cofnąć.</item>
     </plurals>
-    <string name="cat_with_limit">Kot, limit %1$d</string>
-    <string name="dog_with_limit">Pies, limit %1$d</string>
+    <string name="limit_short">limit %1$d</string>
     <string name="count_breaths">Policz oddechy</string>
     <string name="no_counts">Nie ma jeszcze pomiarów. Poczekaj, aż %1$s zaśnie, i dotknij „Policz oddechy”.</string>
     <string name="add_past">Dodaj wcześniejszy pomiar</string>

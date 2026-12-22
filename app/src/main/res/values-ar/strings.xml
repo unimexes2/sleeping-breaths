@@ -7,6 +7,8 @@
     <string name="pet_name">اسم حيوانك الأليف</string>
     <string name="cat">قطة</string>
     <string name="dog">كلب</string>
+    <string name="female">أنثى</string>
+    <string name="male">ذكر</string>
     <string name="name_missing">اكتب اسم حيوانك الأليف.</string>
     <string name="kind_missing">اختر قطة أو كلبًا.</string>
     <string name="limit_label">الحد، بعدد الأنفاس في الدقيقة</string>
@@ -24,8 +26,7 @@
         <item quantity="many">سيُحذف أيضًا %1$d قياسًا. لا يمكن التراجع عن ذلك.</item>
         <item quantity="other">سيُحذف أيضًا %1$d قياس. لا يمكن التراجع عن ذلك.</item>
     </plurals>
-    <string name="cat_with_limit">قطة، الحد %1$d</string>
-    <string name="dog_with_limit">كلب، الحد %1$d</string>
+    <string name="limit_short">الحد %1$d</string>
     <string name="count_breaths">عدّ الأنفاس</string>
     <string name="no_counts">لا توجد قياسات بعد. انتظر حتى ينام حيوانك %1$s، ثم اضغط على «عدّ الأنفاس».</string>
     <string name="add_past">إضافة قياس سابق</string>

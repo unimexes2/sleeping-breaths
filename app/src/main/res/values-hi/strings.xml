@@ -7,6 +7,8 @@
     <string name="pet_name">आपके पालतू का नाम</string>
     <string name="cat">बिल्ली</string>
     <string name="dog">कुत्ता</string>
+    <string name="female">मादा</string>
+    <string name="male">नर</string>
     <string name="name_missing">अपने पालतू का नाम लिखें।</string>
     <string name="kind_missing">बिल्ली या कुत्ता चुनें।</string>
     <string name="limit_label">सीमा, प्रति मिनट साँसें</string>
@@ -20,8 +22,7 @@
         <item quantity="one">%1$d माप भी हट जाएगा। इसे वापस नहीं लाया जा सकता।</item>
         <item quantity="other">%1$d माप भी हट जाएँगे। इन्हें वापस नहीं लाया जा सकता।</item>
     </plurals>
-    <string name="cat_with_limit">बिल्ली, सीमा %1$d</string>
-    <string name="dog_with_limit">कुत्ता, सीमा %1$d</string>
+    <string name="limit_short">सीमा %1$d</string>
     <string name="count_breaths">साँसें गिनें</string>
     <string name="no_counts">अभी तक कोई माप नहीं है। %1$s के सोने तक रुकें, फिर “साँसें गिनें” पर टैप करें।</string>
     <string name="add_past">पुराना माप जोड़ें</string>

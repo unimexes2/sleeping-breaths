@@ -7,6 +7,8 @@
     <string name="pet_name">宠物的名字</string>
     <string name="cat">猫</string>
     <string name="dog">狗</string>
+    <string name="female">母</string>
+    <string name="male">公</string>
     <string name="name_missing">请输入宠物的名字。</string>
     <string name="kind_missing">请选择猫或狗。</string>
     <string name="limit_label">上限（每分钟呼吸次数）</string>
@@ -19,8 +21,7 @@
     <plurals name="delete_pet_text">
         <item quantity="other">还会删除 %1$d 条记录，且无法撤销。</item>
     </plurals>
-    <string name="cat_with_limit">猫，上限 %1$d</string>
-    <string name="dog_with_limit">狗，上限 %1$d</string>
+    <string name="limit_short">上限 %1$d</string>
     <string name="count_breaths">数呼吸</string>
     <string name="no_counts">还没有记录。等%1$s睡着后，点按“数呼吸”。</string>
     <string name="add_past">添加以前的记录</string>

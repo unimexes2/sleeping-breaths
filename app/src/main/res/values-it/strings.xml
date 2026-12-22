@@ -7,6 +7,8 @@
     <string name="pet_name">Nome del tuo animale</string>
     <string name="cat">Gatto</string>
     <string name="dog">Cane</string>
+    <string name="female">Femmina</string>
+    <string name="male">Maschio</string>
     <string name="name_missing">Scrivi il nome del tuo animale.</string>
     <string name="kind_missing">Scegli gatto o cane.</string>
     <string name="limit_label">Limite, in respiri al minuto</string>
@@ -21,8 +23,7 @@
         <item quantity="many">Verranno eliminate anche %1$d misurazioni. Non si può annullare.</item>
         <item quantity="other">Verranno eliminate anche %1$d misurazioni. Non si può annullare.</item>
     </plurals>
-    <string name="cat_with_limit">Gatto, limite %1$d</string>
-    <string name="dog_with_limit">Cane, limite %1$d</string>
+    <string name="limit_short">limite %1$d</string>
     <string name="count_breaths">Conta i respiri</string>
     <string name="no_counts">Ancora nessuna misurazione. Aspetta che %1$s dorma, poi tocca «Conta i respiri».</string>
     <string name="add_past">Aggiungi misurazione passata</string>

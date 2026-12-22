@@ -7,6 +7,8 @@
     <string name="pet_name">Кличка улюбленця</string>
     <string name="cat">Кішка</string>
     <string name="dog">Собака</string>
+    <string name="female">Дівчинка</string>
+    <string name="male">Хлопчик</string>
     <string name="name_missing">Введіть кличку улюбленця.</string>
     <string name="kind_missing">Виберіть: кішка чи собака.</string>
     <string name="limit_label">Межа, вдихів за хвилину</string>
@@ -22,8 +24,7 @@
         <item quantity="many">Також буде видалено %1$d вимірювань. Це не можна скасувати.</item>
         <item quantity="other">Також буде видалено %1$d вимірювання. Це не можна скасувати.</item>
     </plurals>
-    <string name="cat_with_limit">Кішка, межа %1$d</string>
-    <string name="dog_with_limit">Собака, межа %1$d</string>
+    <string name="limit_short">межа %1$d</string>
     <string name="count_breaths">Порахувати вдихи</string>
     <string name="no_counts">Вимірювань ще немає. Зачекайте, поки %1$s засне, і натисніть «Порахувати вдихи».</string>
     <string name="add_past">Додати минуле вимірювання</string>
