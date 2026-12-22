@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sleeping Breaths</string>
+
+    <!-- First start and pets -->
+    <string name="welcome">Count your cat\'s or dog\'s breaths while they sleep, and keep the numbers for your vet.</string>
+    <string name="begin">Begin</string>
+    <string name="have_backup">I have a backup file</string>
+    <string name="pet_name">Your pet\'s name</string>
+    <string name="cat">Cat</string>
+    <string name="dog">Dog</string>
+    <string name="name_missing">Type your pet\'s name.</string>
+    <string name="kind_missing">Choose cat or dog.</string>
+    <string name="limit_label">Limit, in breaths a minute</string>
+    <string name="limit_help">Ask your vet which limit to use. Many use 30 for a sleeping cat or dog.</string>
+    <string name="limit_wrong">Enter a number from %1$d to %2$d.</string>
+    <string name="add_pet">Add a pet</string>
+    <string name="edit_pet">Edit pet</string>
+    <string name="delete_pet">Delete %1$s</string>
+    <string name="delete_pet_title">Delete %1$s?</string>
+    <plurals name="delete_pet_text">
+        <item quantity="one">%1$d count will be deleted too. This can\'t be undone.</item>
+        <item quantity="other">%1$d counts will be deleted too. This can\'t be undone.</item>
+    </plurals>
+    <string name="cat_with_limit">Cat, limit %1$d</string>
+    <string name="dog_with_limit">Dog, limit %1$d</string>
+
+    <!-- Home -->
+    <string name="count_breaths">Count breaths</string>
+    <string name="no_counts">Nothing counted yet. Wait until %1$s is asleep, then tap “Count breaths”.</string>
+    <string name="type_old_numbers">Type in numbers from before</string>
+    <string name="type_a_number">Type a number</string>
+    <string name="breaths_a_minute">breaths a minute</string>
+    <string name="day_at_time">%1$s, %2$s</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="history">History</string>
+    <string name="above_short">above %1$d</string>
+    <string name="span_month">30 days</string>
+    <string name="span_half_year">6 months</string>
+    <string name="span_all">All</string>
+    <string name="chart_limit">limit %1$d</string>
+    <string name="chart_empty">No counts in this period.</string>
+    <plurals name="chart_summary">
+        <item quantity="one">Chart of %1$d count: %3$d breaths a minute.</item>
+        <item quantity="other">Chart of %1$d counts, from %2$d to %3$d breaths a minute.</item>
+    </plurals>
+
+    <!-- Counting -->
+    <string name="ready_title">Is %1$s asleep?</string>
+    <string name="ready_how">Tap the screen each time the chest rises. In and out is one breath.</string>
+    <string name="ready_panting">Don\'t count while your pet is panting, purring or dreaming. Wait until the breathing is calm.</string>
+    <string name="seconds">%1$d seconds</string>
+    <string name="start">Start</string>
+    <string name="not_now">Not now</string>
+    <string name="tap_each_breath">Tap at every breath</string>
+    <string name="tap_label">Tap at every breath</string>
+    <string name="seconds_left">%1$d s</string>
+    <string name="take_back">Take back a tap</string>
+    <string name="stop">Stop</string>
+    <string name="no_taps">No breaths were tapped, so nothing was saved.</string>
+    <string name="count_interrupted">The count stopped because you left the app. Nothing was saved.</string>
+
+    <!-- Result -->
+    <plurals name="how_counted">
+        <item quantity="one">%1$d breath in %2$d seconds. Saved.</item>
+        <item quantity="other">%1$d breaths in %2$d seconds. Saved.</item>
+    </plurals>
+    <string name="above_limit">This is above your limit of %1$d. Count again a few times over the next two hours. If it stays high, call your vet.</string>
+    <string name="within_limit">This is not above your limit of %1$d.</string>
+    <string name="above_limit_before">This was above your limit of %1$d.</string>
+    <string name="very_low">This is very low. Breaths are easy to miss, so count again to be sure. If your pet is hard to wake or seems unwell, call a vet straight away.</string>
+    <string name="struggling">If %1$s is struggling to breathe, call a vet straight away, whatever the number.</string>
+    <string name="done">Done</string>
+    <string name="count_again">Count again</string>
+    <string name="miscounted">I miscounted, replace this one</string>
+    <string name="replaced">The earlier count was replaced.</string>
+    <string name="dont_keep">Don\'t keep this one</string>
+
+    <!-- Records -->
+    <string name="change">Change</string>
+    <string name="change_count">Change this count</string>
+    <string name="delete_count">Delete this count</string>
+    <string name="rate_wrong">Enter a number from %1$d to %2$d.</string>
+    <string name="in_the_future">This time is in the future.</string>
+    <string name="add">Add</string>
+    <string name="just_added">Just added</string>
+    <string name="deleted">Count deleted.</string>
+    <string name="undo">Undo</string>
+
+    <!-- More -->
+    <string name="more">More</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="keep">Keep</string>
+    <string name="pets">Pets</string>
+    <string name="backup">Backup</string>
+    <string name="backup_text">Your records are kept on this phone. Android may also copy them if you turned its backup on. To be safe, save them to a file now and then, and keep it somewhere other than the phone. Opening a backup only adds what is missing.</string>
+    <string name="last_backup">Last backup: %1$s</string>
+    <string name="never_backed_up">No backup saved yet.</string>
+    <string name="save_backup">Save a backup</string>
+    <string name="restore_backup">Open a backup</string>
+    <plurals name="backup_saved">
+        <item quantity="one">Backup saved and checked: %1$d count.</item>
+        <item quantity="other">Backup saved and checked: %1$d counts.</item>
+    </plurals>
+    <plurals name="restored">
+        <item quantity="one">%1$d count added.</item>
+        <item quantity="other">%1$d counts added.</item>
+    </plurals>
+    <string name="backup_failed">The backup could not be saved. Try another place.</string>
+    <string name="restore_failed">This file could not be opened. Nothing was changed.</string>
+    <string name="not_a_backup">This file is not a Sleeping Breaths backup, or it is damaged. Nothing was changed.</string>
+    <string name="backup_is_newer">This backup was made by a newer version of the app. Update the app, then try again.</string>
+    <string name="about">About</string>
+    <string name="about_text">Free, with no ads and no account, for good. The code is open, under the MIT licence. The app has no access to the internet.</string>
+    <string name="about_not_vet">This app counts and remembers. It can\'t tell whether your pet is well or ill. Your vet can.</string>
+    <string name="dedication">Dedicated to Glasha, a much-loved cat who had heart disease.</string>
+    <string name="sphynx">A sphynx cat lying on a blanket</string>
+</resources>

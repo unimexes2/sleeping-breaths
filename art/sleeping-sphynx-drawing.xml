@@ -1,0 +1,14 @@
+<!-- A sleeping sphynx: big ears, bare wrinkled skin, thin tail. The arcs are its breath. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#E9BBAC" android:pathData="M36,78C36,56 47,45 61,45C76,45 84,56 84,67C84,75 79,78 72,78Z" />
+    <path android:pathData="M66,52C70,54 73,57.500 74,61.500M70,49.500C75,52 78.500,56 79.500,61" android:strokeColor="#CF9584" android:strokeWidth="1.500" android:strokeLineCap="round" />
+    <path android:pathData="M81,71C79,76.500 72,76 64,76C60,76 57.500,75.500 56,74" android:strokeColor="#F6D8CD" android:strokeWidth="3.600" android:strokeLineCap="round" />
+    <path android:fillColor="#F6D8CD" android:pathData="M27.500,59C25,51 23,43 23.500,35C30,37.500 35.500,42.500 38.500,48.500C41,47.800 45,47.800 47.500,48.500C50.500,42.500 56,37.500 62.500,35C63,43 61,51 58.500,59C58.500,66 53,71 49.500,75C46.500,78.500 39.500,78.500 36.500,75C33,71 27.500,66 27.500,59Z" />
+    <path android:fillColor="#DD9B8A" android:pathData="M29.500,54C27.700,49 26.500,44 26.600,39.500C30.500,41.800 33.800,45.500 35.500,49.800C33,50.800 31,52.200 29.500,54Z" />
+    <path android:fillColor="#DD9B8A" android:pathData="M56.500,54C58.300,49 59.500,44 59.400,39.500C55.500,41.800 52.200,45.500 50.500,49.800C53,50.800 55,52.200 56.500,54Z" />
+    <path android:pathData="M39,52.500C41.500,54 44.500,54 47,52.500M38,56C41.200,58 44.800,58 48,56" android:strokeColor="#CF9584" android:strokeWidth="1.400" android:strokeLineCap="round" />
+    <path android:pathData="M32.500,62.500C34.500,65.300 37.800,65.300 39.500,63.300M53.500,62.500C51.500,65.300 48.200,65.300 46.500,63.300" android:strokeColor="#3A2A3A" android:strokeWidth="1.800" android:strokeLineCap="round" />
+    <path android:fillColor="#C9776A" android:pathData="M40.800,68.300H45.200C45.200,70 43.800,71 43,71C42.200,71 40.800,70 40.800,68.300Z" />
+    <path android:pathData="M43,71C43,73 41,73.800 39.500,73M43,71C43,73 45,73.800 46.500,73" android:strokeColor="#3A2A3A" android:strokeWidth="1.200" android:strokeLineCap="round" />
+    <path android:pathData="M67,39C72.500,39.500 77.500,42 81,46M68.500,32.500C75.500,33 81.500,36 86,41" android:strokeColor="#8FB0F5" android:strokeWidth="2.600" android:strokeLineCap="round" />
+</vector>
