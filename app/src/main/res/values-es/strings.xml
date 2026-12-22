@@ -108,6 +108,7 @@
     <string name="backup_is_newer">Esta copia se hizo con una versión más nueva de la aplicación. Actualízala y vuelve a intentarlo.</string>
     <string name="about">Acerca de</string>
     <string name="about_text">Gratis, sin anuncios y sin cuenta, para siempre. El código es abierto, con licencia MIT. La aplicación no tiene acceso a Internet.</string>
+    <string name="privacy">Política de privacidad</string>
     <string name="about_not_vet">Esta aplicación cuenta y guarda los números. No puede decir si tu mascota está sana o enferma. Tu veterinario sí.</string>
     <string name="dedication">Dedicada a Glasha, una gata muy querida que tenía una enfermedad del corazón.</string>
     <string name="sphynx">Un gato esfinge tumbado sobre una manta</string>

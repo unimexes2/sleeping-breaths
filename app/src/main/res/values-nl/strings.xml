@@ -103,6 +103,7 @@
     <string name="backup_is_newer">Deze back-up komt uit een nieuwere versie van de app. Werk de app bij en probeer het opnieuw.</string>
     <string name="about">Over de app</string>
     <string name="about_text">Gratis, zonder advertenties en zonder account, voor altijd. De code is open, onder de MIT-licentie. De app heeft geen toegang tot internet.</string>
+    <string name="privacy">Privacybeleid</string>
     <string name="about_not_vet">Deze app telt en onthoudt. De app kan niet zeggen of je huisdier gezond of ziek is. Je dierenarts wel.</string>
     <string name="dedication">Opgedragen aan Glasha, een zeer geliefde kat met een hartziekte.</string>
     <string name="sphynx">Een sphynx-kat die op een deken ligt</string>

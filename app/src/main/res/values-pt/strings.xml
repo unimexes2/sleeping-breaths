@@ -108,6 +108,7 @@
     <string name="backup_is_newer">Este backup foi feito por uma versão mais nova do app. Atualize o app e tente de novo.</string>
     <string name="about">Sobre</string>
     <string name="about_text">Grátis, sem anúncios e sem conta, para sempre. O código é aberto, com licença MIT. O app não tem acesso à internet.</string>
+    <string name="privacy">Política de privacidade</string>
     <string name="about_not_vet">Este app conta e guarda os números. Ele não sabe dizer se o seu pet está bem ou doente. O veterinário sabe.</string>
     <string name="dedication">Dedicado a Glasha, uma gata muito amada que tinha uma doença do coração.</string>
     <string name="sphynx">Um gato sphynx deitado sobre uma manta</string>

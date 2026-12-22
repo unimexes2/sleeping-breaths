@@ -103,6 +103,7 @@
     <string name="backup_is_newer">Bu yedek, uygulamanın daha yeni bir sürümünden. Uygulamayı güncelleyip yeniden deneyin.</string>
     <string name="about">Hakkında</string>
     <string name="about_text">Sonsuza kadar ücretsiz, reklamsız ve hesapsız. Kod açık, MIT lisanslı. Uygulamanın internet erişimi yok.</string>
+    <string name="privacy">Gizlilik politikası</string>
     <string name="about_not_vet">Bu uygulama sayar ve hatırlar. Hayvanınızın iyi mi hasta mı olduğunu söyleyemez. Veterineriniz söyleyebilir.</string>
     <string name="dedication">Kalp hastası olan, çok sevilen kedi Glasha\'ya adanmıştır.</string>
     <string name="sphynx">Battaniyenin üzerinde yatan bir sfenks kedisi</string>

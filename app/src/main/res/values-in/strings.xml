@@ -98,6 +98,7 @@
     <string name="backup_is_newer">Cadangan ini dibuat oleh versi aplikasi yang lebih baru. Perbarui aplikasi, lalu coba lagi.</string>
     <string name="about">Tentang</string>
     <string name="about_text">Gratis, tanpa iklan dan tanpa akun, selamanya. Kodenya terbuka dengan lisensi MIT. Aplikasi ini tidak punya akses internet.</string>
+    <string name="privacy">Kebijakan privasi</string>
     <string name="about_not_vet">Aplikasi ini menghitung dan mengingat. Aplikasi ini tidak bisa menilai apakah hewan Anda sehat atau sakit. Dokter hewan bisa.</string>
     <string name="dedication">Didedikasikan untuk Glasha, kucing tersayang yang mengidap penyakit jantung.</string>
     <string name="sphynx">Kucing sphynx berbaring di atas selimut</string>

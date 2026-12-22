@@ -5,13 +5,15 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.size
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.platform.UriHandler
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.unit.dp
-import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.isRoot
+import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onFirst
 import androidx.compose.ui.test.onNodeWithContentDescription
@@ -20,6 +22,7 @@ import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.unit.dp
 import androidx.test.core.app.ApplicationProvider
 import com.github.takahirom.roborazzi.captureRoboImage
 import org.junit.Assert.assertEquals
@@ -96,7 +99,10 @@ class ScreensTest {
     fun homeWithAMonth() {
         fill(*month)
         val model = AppModel(app)
-        compose.setContent { App(model) }
+        var links: (String) -> Unit = {}
+        compose.setContent {
+            CompositionLocalProvider(LocalUriHandler provides object : UriHandler { override fun openUri(uri: String) = links(uri) }) { App(model) }
+        }
         picture("6-home")
         compose.onNodeWithText("No backup saved yet.").assertExists()
         compose.onNodeWithText("Type a number").performClick()
@@ -109,6 +115,10 @@ class ScreensTest {
         compose.onNodeWithContentDescription("A sphynx cat lying on a blanket").performScrollTo()
         compose.onNodeWithText("Dedicated to Glasha", substring = true).performScrollTo()
         picture("8b-dedication")
+        var opened = ""
+        links = { opened = it }
+        compose.onNodeWithText("Privacy policy").performScrollTo().performClick()
+        assertEquals("https://unimexes2.github.io/sleeping-breaths/privacy.html", opened)
         compose.onNodeWithText("Pets").performScrollTo()
         compose.onNodeWithText("Minou").performClick()
         compose.onNodeWithText("Delete Minou").performClick()

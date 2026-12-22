@@ -98,6 +98,7 @@
     <string name="backup_is_newer">这个备份来自更新版本的应用。请更新应用后再试。</string>
     <string name="about">关于</string>
     <string name="about_text">永久免费，没有广告，也不需要账号。代码以 MIT 许可证公开。应用不会访问互联网。</string>
+    <string name="privacy">隐私政策</string>
     <string name="about_not_vet">这个应用只负责计数和记录，无法判断宠物是否健康。兽医可以。</string>
     <string name="dedication">献给格拉莎，一只备受宠爱、患有心脏病的猫。</string>
     <string name="sphynx">一只躺在毯子上的斯芬克斯猫</string>

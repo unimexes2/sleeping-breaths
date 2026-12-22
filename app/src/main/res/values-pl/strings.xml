@@ -113,6 +113,7 @@
     <string name="backup_is_newer">Ta kopia pochodzi z nowszej wersji aplikacji. Zaktualizuj aplikację i spróbuj ponownie.</string>
     <string name="about">O aplikacji</string>
     <string name="about_text">Za darmo, bez reklam i bez konta, na zawsze. Kod jest otwarty, na licencji MIT. Aplikacja nie ma dostępu do internetu.</string>
+    <string name="privacy">Polityka prywatności</string>
     <string name="about_not_vet">Ta aplikacja liczy i zapamiętuje. Nie powie, czy zwierzę jest zdrowe, czy chore. Weterynarz to potrafi.</string>
     <string name="dedication">Dedykowana Glashy, bardzo kochanej kotce, która miała chorobę serca.</string>
     <string name="sphynx">Kot sfinks leżący na kocu</string>

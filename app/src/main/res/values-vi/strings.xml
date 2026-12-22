@@ -98,6 +98,7 @@
     <string name="backup_is_newer">Bản sao này được tạo bởi phiên bản ứng dụng mới hơn. Hãy cập nhật ứng dụng rồi thử lại.</string>
     <string name="about">Giới thiệu</string>
     <string name="about_text">Miễn phí, không quảng cáo và không cần tài khoản, mãi mãi. Mã nguồn mở theo giấy phép MIT. Ứng dụng không truy cập Internet.</string>
+    <string name="privacy">Chính sách quyền riêng tư</string>
     <string name="about_not_vet">Ứng dụng này đếm và ghi nhớ. Ứng dụng không thể biết thú cưng khỏe hay bệnh. Bác sĩ thú y thì có thể.</string>
     <string name="dedication">Dành tặng Glasha, cô mèo rất được yêu thương từng mắc bệnh tim.</string>
     <string name="sphynx">Mèo sphynx nằm trên chăn</string>

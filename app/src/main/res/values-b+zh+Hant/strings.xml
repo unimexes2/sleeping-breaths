@@ -98,6 +98,7 @@
     <string name="backup_is_newer">這個備份來自較新版本的應用程式。請更新應用程式後再試。</string>
     <string name="about">關於</string>
     <string name="about_text">永久免費，沒有廣告，也不需要帳號。程式碼以 MIT 授權條款公開。應用程式不會連上網際網路。</string>
+    <string name="privacy">隱私權政策</string>
     <string name="about_not_vet">這個應用程式只負責計數和記錄，無法判斷寵物是否健康。獸醫可以。</string>
     <string name="dedication">獻給格拉莎，一隻備受寵愛、患有心臟病的貓。</string>
     <string name="sphynx">一隻躺在毯子上的斯芬克斯貓</string>

@@ -114,6 +114,7 @@
     <string name="backup_is_newer">Cette sauvegarde vient d\'une version plus récente. Mettez l\'application à jour, puis réessayez.</string>
     <string name="about">À propos</string>
     <string name="about_text">Gratuit, sans publicité et sans compte, pour toujours. Le code est ouvert, sous licence MIT. L\'application n\'a pas accès à Internet.</string>
+    <string name="privacy">Politique de confidentialité</string>
     <string name="about_not_vet">Cette application compte et garde les chiffres. Elle ne peut pas dire si votre animal va bien ou s\'il est malade. Votre vétérinaire, oui.</string>
     <string name="dedication">Dédiée à Glasha, un chat très aimé qui avait une maladie du cœur.</string>
     <string name="sphynx">Un chat sphynx couché sur un plaid</string>

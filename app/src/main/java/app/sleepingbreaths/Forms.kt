@@ -11,6 +11,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
@@ -40,6 +41,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -165,6 +167,8 @@ fun ReadingScreen(model: AppModel, reading: Reading?) = Page(stringResource(if (
     }
 }
 
+private const val PRIVACY = "https://unimexes2.github.io/sleeping-breaths/privacy.html"
+
 @Composable
 fun MoreScreen(model: AppModel) = Page(stringResource(R.string.more), model::back) {
     Card {
@@ -197,6 +201,9 @@ fun MoreScreen(model: AppModel) = Page(stringResource(R.string.more), model::bac
     SectionTitle(stringResource(R.string.about), Modifier.padding(top = 32.dp, bottom = 4.dp))
     Text(stringResource(R.string.about_text))
     Text(stringResource(R.string.about_not_vet), Modifier.padding(top = 12.dp))
+    // Opens in the browser. A phone without one simply does nothing.
+    val uris = LocalUriHandler.current
+    TextButton({ runCatching { uris.openUri(PRIVACY) } }, contentPadding = PaddingValues(horizontal = 0.dp)) { Text(stringResource(R.string.privacy)) }
 
     Image(
         painterResource(R.drawable.glasha), stringResource(R.string.sphynx),

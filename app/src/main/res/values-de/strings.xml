@@ -103,6 +103,7 @@
     <string name="backup_is_newer">Diese Sicherung stammt aus einer neueren Version der App. Aktualisieren Sie die App und versuchen Sie es noch einmal.</string>
     <string name="about">Über die App</string>
     <string name="about_text">Kostenlos, ohne Werbung und ohne Konto, für immer. Der Code ist offen, unter der MIT-Lizenz. Die App hat keinen Zugriff auf das Internet.</string>
+    <string name="privacy">Datenschutzerklärung</string>
     <string name="about_not_vet">Diese App zählt und merkt sich die Zahlen. Sie kann nicht sagen, ob Ihr Tier gesund oder krank ist. Ihre Tierarztpraxis kann das.</string>
     <string name="dedication">Glasha gewidmet, einer sehr geliebten Katze, die herzkrank war.</string>
     <string name="sphynx">Eine Sphynx-Katze, die auf einer Decke liegt</string>

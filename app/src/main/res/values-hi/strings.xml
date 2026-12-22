@@ -103,6 +103,7 @@
     <string name="backup_is_newer">यह बैकअप ऐप के नए वर्शन से बना है। ऐप अपडेट करें, फिर कोशिश करें।</string>
     <string name="about">ऐप के बारे में</string>
     <string name="about_text">हमेशा मुफ़्त, बिना विज्ञापन और बिना खाते के। कोड MIT लाइसेंस के तहत खुला है। ऐप के पास इंटरनेट की पहुँच नहीं है।</string>
+    <string name="privacy">निजता नीति</string>
     <string name="about_not_vet">यह ऐप गिनता और याद रखता है। यह नहीं बता सकता कि आपका पालतू स्वस्थ है या बीमार। पशु चिकित्सक बता सकते हैं।</string>
     <string name="dedication">ग्लाशा को समर्पित, एक बहुत प्यारी बिल्ली जिसे दिल की बीमारी थी।</string>
     <string name="sphynx">कंबल पर लेटी स्फ़िंक्स बिल्ली</string>

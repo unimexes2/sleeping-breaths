@@ -115,6 +115,7 @@
     <string name="backup_is_newer">This backup was made by a newer version of the app. Update the app, then try again.</string>
     <string name="about">About</string>
     <string name="about_text">Free, with no ads and no account, for good. The code is open, under the MIT licence. The app has no access to the internet.</string>
+    <string name="privacy">Privacy policy</string>
     <string name="about_not_vet">This app counts and remembers. It can\'t tell whether your pet is well or ill. Your vet can.</string>
     <string name="dedication">Dedicated to Glasha, a much-loved cat who had heart disease.</string>
     <string name="sphynx">A sphynx cat lying on a blanket</string>

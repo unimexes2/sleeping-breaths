@@ -98,6 +98,7 @@
     <string name="backup_is_newer">このバックアップは新しいバージョンのアプリで作成されています。アプリを更新してから、もう一度お試しください。</string>
     <string name="about">このアプリについて</string>
     <string name="about_text">ずっと無料で、広告もアカウントもありません。コードはMITライセンスで公開しています。アプリはインターネットに接続しません。</string>
+    <string name="privacy">プライバシー ポリシー</string>
     <string name="about_not_vet">このアプリは数えて記録するだけです。ペットが健康か病気かは判断できません。判断できるのは獣医師です。</string>
     <string name="dedication">心臓病を抱えながら、とても愛された猫、グラーシャに捧げます。</string>
     <string name="sphynx">毛布の上に横たわるスフィンクス猫</string>
