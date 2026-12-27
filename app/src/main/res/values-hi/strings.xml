@@ -105,6 +105,8 @@
     <string name="backup_is_newer">यह बैकअप ऐप के नए वर्शन से बना है। ऐप अपडेट करें, फिर कोशिश करें।</string>
     <string name="night_mode">रात मोड</string>
     <string name="night_mode_help">स्क्रीन को गहरे रंग में रखता है, ताकि रोशनी से आपका पालतू न जागे।</string>
+    <string name="language">भाषा</string>
+    <string name="language_of_phone">फ़ोन की भाषा</string>
     <string name="about">ऐप के बारे में</string>
     <string name="about_text">हमेशा मुफ़्त, बिना विज्ञापन और बिना खाते के। कोड MIT लाइसेंस के तहत खुला है। ऐप के पास इंटरनेट की पहुँच नहीं है।</string>
     <string name="privacy">निजता नीति</string>

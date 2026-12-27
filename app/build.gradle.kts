@@ -19,8 +19,8 @@ android {
         applicationId = "app.sleepingbreaths"
         minSdk = 26
         targetSdk = 36
-        versionCode = 4
-        versionName = "1.0.3"
+        versionCode = 5
+        versionName = "1.1.0"
     }
     signingConfigs {
         if (signing.containsKey("storeFile")) create("upload") {
@@ -43,6 +43,8 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     buildFeatures { compose = true }
+    // Google Play would otherwise install only the languages of the phone, and choosing another in the app would show English.
+    bundle { language { enableSplit = false } }
     androidResources {
         generateLocaleConfig = true
         // Only the languages the app is translated into, not the many that libraries bring along.

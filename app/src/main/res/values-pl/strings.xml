@@ -115,6 +115,8 @@
     <string name="backup_is_newer">Ta kopia pochodzi z nowszej wersji aplikacji. Zaktualizuj aplikację i spróbuj ponownie.</string>
     <string name="night_mode">Tryb nocny</string>
     <string name="night_mode_help">Ekran pozostaje ciemny, żeby światło nie obudziło zwierzęcia.</string>
+    <string name="language">Język</string>
+    <string name="language_of_phone">Taki jak w telefonie</string>
     <string name="about">O aplikacji</string>
     <string name="about_text">Za darmo, bez reklam i bez konta, na zawsze. Kod jest otwarty, na licencji MIT. Aplikacja nie ma dostępu do internetu.</string>
     <string name="privacy">Polityka prywatności</string>

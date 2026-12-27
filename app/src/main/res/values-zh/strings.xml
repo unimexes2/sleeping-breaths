@@ -100,6 +100,8 @@
     <string name="backup_is_newer">这个备份来自更新版本的应用。请更新应用后再试。</string>
     <string name="night_mode">夜间模式</string>
     <string name="night_mode_help">让屏幕保持深色，避免光线吵醒宠物。</string>
+    <string name="language">语言</string>
+    <string name="language_of_phone">与手机相同</string>
     <string name="about">关于</string>
     <string name="about_text">永久免费，没有广告，也不需要账号。代码以 MIT 许可证公开。应用不会访问互联网。</string>
     <string name="privacy">隐私政策</string>

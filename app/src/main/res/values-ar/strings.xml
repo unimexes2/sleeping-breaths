@@ -125,6 +125,8 @@
     <string name="backup_is_newer">أُنشئت هذه النسخة بإصدار أحدث من التطبيق. حدّث التطبيق ثم حاول مرة أخرى.</string>
     <string name="night_mode">الوضع الليلي</string>
     <string name="night_mode_help">يُبقي الشاشة داكنة حتى لا يوقظ الضوء حيوانك.</string>
+    <string name="language">اللغة</string>
+    <string name="language_of_phone">مثل لغة الهاتف</string>
     <string name="about">حول التطبيق</string>
     <string name="about_text">مجاني، بلا إعلانات وبلا حساب، إلى الأبد. الشيفرة مفتوحة بموجب رخصة MIT. لا يملك التطبيق وصولًا إلى الإنترنت.</string>
     <string name="privacy">سياسة الخصوصية</string>

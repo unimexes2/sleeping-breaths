@@ -1,7 +1,8 @@
 package app.sleepingbreaths
 
 const val USUAL_LIMIT = 30
-val POSSIBLE_RATES = 1..200
+/** Up to the fastest that can be tapped: a backup must accept every number that counting can save. */
+val POSSIBLE_RATES = 1..(60_000 / Counter.BOUNCE_MS).toInt()
 val POSSIBLE_LIMITS = 10..100
 
 /**

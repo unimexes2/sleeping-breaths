@@ -1,6 +1,6 @@
 # Privacy policy for Sleeping Breaths
 
-Last updated: 22 December 2026
+Last updated: 27 December 2026
 
 This policy covers the Android app Sleeping Breaths (`app.sleepingbreaths`), published on Google Play by katekit.
 
@@ -10,8 +10,9 @@ The app sends no data to us or to anyone else. It has no internet access, no ads
 
 ## What the app keeps on your phone
 
-- the name you give each pet, whether it is a cat or a dog, and the breathing limit you set
+- the name you give each pet, whether it is a cat or a dog, female or male if you say so, and the breathing limit you set
 - each count: the date and time, the number of breaths, and how long you counted
+- your settings, such as the language and night mode
 
 The app keeps this in its own private storage, which other apps can't normally read. We can't see it.
 

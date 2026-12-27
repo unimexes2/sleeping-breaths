@@ -100,6 +100,8 @@
     <string name="backup_is_newer">더 최신 버전의 앱에서 만든 백업입니다. 앱을 업데이트한 뒤 다시 시도하세요.</string>
     <string name="night_mode">야간 모드</string>
     <string name="night_mode_help">빛 때문에 반려동물이 깨지 않도록 화면을 어둡게 유지합니다.</string>
+    <string name="language">언어</string>
+    <string name="language_of_phone">휴대전화와 동일</string>
     <string name="about">앱 정보</string>
     <string name="about_text">광고도 계정도 없이 언제까지나 무료입니다. 코드는 MIT 라이선스로 공개되어 있습니다. 앱은 인터넷에 접속하지 않습니다.</string>
     <string name="privacy">개인정보처리방침</string>

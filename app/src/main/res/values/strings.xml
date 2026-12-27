@@ -117,6 +117,8 @@
     <string name="backup_is_newer">This backup was made by a newer version of the app. Update the app, then try again.</string>
     <string name="night_mode">Night mode</string>
     <string name="night_mode_help">Keeps the screen dark, so the light doesn\'t wake your pet.</string>
+    <string name="language">Language</string>
+    <string name="language_of_phone">Same as the phone</string>
     <string name="about">About</string>
     <string name="about_text">Free, with no ads and no account, for good. The code is open, under the MIT licence. The app has no access to the internet.</string>
     <string name="privacy">Privacy policy</string>

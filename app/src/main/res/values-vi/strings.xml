@@ -100,6 +100,8 @@
     <string name="backup_is_newer">Bản sao này được tạo bởi phiên bản ứng dụng mới hơn. Hãy cập nhật ứng dụng rồi thử lại.</string>
     <string name="night_mode">Chế độ ban đêm</string>
     <string name="night_mode_help">Giữ màn hình tối để ánh sáng không làm thú cưng thức giấc.</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="language_of_phone">Giống điện thoại</string>
     <string name="about">Giới thiệu</string>
     <string name="about_text">Miễn phí, không quảng cáo và không cần tài khoản, mãi mãi. Mã nguồn mở theo giấy phép MIT. Ứng dụng không truy cập Internet.</string>
     <string name="privacy">Chính sách quyền riêng tư</string>

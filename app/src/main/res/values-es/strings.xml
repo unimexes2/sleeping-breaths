@@ -110,6 +110,8 @@
     <string name="backup_is_newer">Esta copia se hizo con una versión más nueva de la aplicación. Actualízala y vuelve a intentarlo.</string>
     <string name="night_mode">Modo nocturno</string>
     <string name="night_mode_help">Mantiene la pantalla oscura para que la luz no despierte a tu mascota.</string>
+    <string name="language">Idioma</string>
+    <string name="language_of_phone">Igual que el teléfono</string>
     <string name="about">Acerca de</string>
     <string name="about_text">Gratis, sin anuncios y sin cuenta, para siempre. El código es abierto, con licencia MIT. La aplicación no tiene acceso a Internet.</string>
     <string name="privacy">Política de privacidad</string>

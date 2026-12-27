@@ -117,8 +117,8 @@ class ScreensTest {
         picture("6-home")
         compose.onNodeWithText("No backup saved yet.").assertExists()
         compose.onNodeWithText("Add a past count").performClick()
-        compose.onAllNodes(hasSetTextAction()).onFirst().performTextInput("250")
-        compose.onNodeWithText("Enter a number from 1 to 200.").assertExists()
+        compose.onAllNodes(hasSetTextAction()).onFirst().performTextInput("350")
+        compose.onNodeWithText("Enter a number from 1 to 300.").assertExists()
         picture("7-type")
         compose.onNodeWithContentDescription("Back").performClick()
         compose.onNodeWithContentDescription("More").performClick()
@@ -358,6 +358,7 @@ class ScreensTest {
             }
         }
         assertEquals(18, seen.size)
+        assertEquals("and can be chosen in the app", 19, LANGUAGES.size)
     }
 
     @Test

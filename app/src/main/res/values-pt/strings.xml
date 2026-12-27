@@ -110,6 +110,8 @@
     <string name="backup_is_newer">Este backup foi feito por uma versão mais nova do app. Atualize o app e tente de novo.</string>
     <string name="night_mode">Modo noturno</string>
     <string name="night_mode_help">Mantém a tela escura para que a luz não acorde seu animal.</string>
+    <string name="language">Idioma</string>
+    <string name="language_of_phone">O mesmo do celular</string>
     <string name="about">Sobre</string>
     <string name="about_text">Grátis, sem anúncios e sem conta, para sempre. O código é aberto, com licença MIT. O app não tem acesso à internet.</string>
     <string name="privacy">Política de privacidade</string>

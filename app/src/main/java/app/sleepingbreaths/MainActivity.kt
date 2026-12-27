@@ -1,5 +1,7 @@
 package app.sleepingbreaths
 
+import android.content.Context
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
@@ -39,9 +41,14 @@ import androidx.lifecycle.compose.LifecycleResumeEffect
 class MainActivity : ComponentActivity() {
     private val model by viewModels<AppModel>()
 
+    override fun attachBaseContext(base: Context) = super.attachBaseContext(base.inChosenLanguage())
+
     override fun onCreate(savedInstanceState: Bundle?) {
         enableEdgeToEdge()
         super.onCreate(savedInstanceState)
+        handLanguageToAndroid()
+        // The window follows the phone, so it has to be told when only the app is in Arabic, or only the phone.
+        if (Build.VERSION.SDK_INT < 33) window.decorView.layoutDirection = resources.configuration.layoutDirection
         if (model.night) window.setBackgroundDrawable(Night.sky.toArgb().toDrawable())
         setContent { App(model) }
     }

@@ -116,6 +116,8 @@
     <string name="backup_is_newer">Cette sauvegarde vient d\'une version plus récente. Mettez l\'application à jour, puis réessayez.</string>
     <string name="night_mode">Mode nuit</string>
     <string name="night_mode_help">Garde l\'écran sombre pour que la lumière ne réveille pas votre animal.</string>
+    <string name="language">Langue</string>
+    <string name="language_of_phone">Comme le téléphone</string>
     <string name="about">À propos</string>
     <string name="about_text">Gratuit, sans publicité et sans compte, pour toujours. Le code est ouvert, sous licence MIT. L\'application n\'a pas accès à Internet.</string>
     <string name="privacy">Politique de confidentialité</string>

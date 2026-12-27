@@ -100,6 +100,8 @@
     <string name="backup_is_newer">這個備份來自較新版本的應用程式。請更新應用程式後再試。</string>
     <string name="night_mode">夜間模式</string>
     <string name="night_mode_help">讓螢幕保持深色，避免光線吵醒寵物。</string>
+    <string name="language">語言</string>
+    <string name="language_of_phone">與手機相同</string>
     <string name="about">關於</string>
     <string name="about_text">永久免費，沒有廣告，也不需要帳號。程式碼以 MIT 授權條款公開。應用程式不會連上網際網路。</string>
     <string name="privacy">隱私權政策</string>

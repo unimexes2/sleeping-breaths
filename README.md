@@ -11,7 +11,7 @@ The cat in the app and on its icon, and the drawings that show how to count, wer
 - Add past counts you made without the app, for example from a notebook.
 - Save everything to a readable JSON file, and open it again on any phone.
 - 19 languages: Arabic, Chinese (simplified and traditional), Dutch, English, French, German, Hindi, Indonesian, Italian,
-  Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Turkish, Ukrainian and Vietnamese.
+  Japanese, Korean, Polish, Portuguese (Brazil), Russian, Spanish, Turkish, Ukrainian and Vietnamese. The app follows the phone, or you can choose one under More.
 
 Free, with no ads, no account and no permissions, not even internet access. MIT licence. [Privacy policy](docs/privacy.md).
 

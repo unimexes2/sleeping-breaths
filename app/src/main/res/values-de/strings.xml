@@ -105,6 +105,8 @@
     <string name="backup_is_newer">Diese Sicherung stammt aus einer neueren Version der App. Aktualisieren Sie die App und versuchen Sie es noch einmal.</string>
     <string name="night_mode">Nachtmodus</string>
     <string name="night_mode_help">Hält den Bildschirm dunkel, damit das Licht Ihr Tier nicht weckt.</string>
+    <string name="language">Sprache</string>
+    <string name="language_of_phone">Wie auf dem Telefon</string>
     <string name="about">Über die App</string>
     <string name="about_text">Kostenlos, ohne Werbung und ohne Konto, für immer. Der Code ist offen, unter der MIT-Lizenz. Die App hat keinen Zugriff auf das Internet.</string>
     <string name="privacy">Datenschutzerklärung</string>

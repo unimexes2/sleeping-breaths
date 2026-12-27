@@ -105,6 +105,8 @@
     <string name="backup_is_newer">Deze back-up komt uit een nieuwere versie van de app. Werk de app bij en probeer het opnieuw.</string>
     <string name="night_mode">Nachtmodus</string>
     <string name="night_mode_help">Houdt het scherm donker, zodat het licht je dier niet wekt.</string>
+    <string name="language">Taal</string>
+    <string name="language_of_phone">Zelfde als de telefoon</string>
     <string name="about">Over de app</string>
     <string name="about_text">Gratis, zonder advertenties en zonder account, voor altijd. De code is open, onder de MIT-licentie. De app heeft geen toegang tot internet.</string>
     <string name="privacy">Privacybeleid</string>

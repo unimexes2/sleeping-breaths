@@ -100,6 +100,8 @@
     <string name="backup_is_newer">このバックアップは新しいバージョンのアプリで作成されています。アプリを更新してから、もう一度お試しください。</string>
     <string name="night_mode">夜間モード</string>
     <string name="night_mode_help">画面を暗く保ち、光でペットを起こさないようにします。</string>
+    <string name="language">言語</string>
+    <string name="language_of_phone">スマートフォンと同じ</string>
     <string name="about">このアプリについて</string>
     <string name="about_text">ずっと無料で、広告もアカウントもありません。コードはMITライセンスで公開しています。アプリはインターネットに接続しません。</string>
     <string name="privacy">プライバシー ポリシー</string>

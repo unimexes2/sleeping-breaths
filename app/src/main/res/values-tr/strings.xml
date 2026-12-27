@@ -105,6 +105,8 @@
     <string name="backup_is_newer">Bu yedek, uygulamanın daha yeni bir sürümünden. Uygulamayı güncelleyip yeniden deneyin.</string>
     <string name="night_mode">Gece modu</string>
     <string name="night_mode_help">Işık evcil hayvanınızı uyandırmasın diye ekranı karanlık tutar.</string>
+    <string name="language">Dil</string>
+    <string name="language_of_phone">Telefonla aynı</string>
     <string name="about">Hakkında</string>
     <string name="about_text">Sonsuza kadar ücretsiz, reklamsız ve hesapsız. Kod açık, MIT lisanslı. Uygulamanın internet erişimi yok.</string>
     <string name="privacy">Gizlilik politikası</string>

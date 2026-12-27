@@ -115,6 +115,8 @@
     <string name="backup_is_newer">Эта копия создана в более новой версии приложения. Обновите приложение и попробуйте снова.</string>
     <string name="night_mode">Ночной режим</string>
     <string name="night_mode_help">Экран остаётся тёмным, чтобы свет не разбудил питомца.</string>
+    <string name="language">Язык</string>
+    <string name="language_of_phone">Как на телефоне</string>
     <string name="about">О приложении</string>
     <string name="about_text">Бесплатно, без рекламы и без учётной записи, навсегда. Код открыт по лицензии MIT. У приложения нет доступа к интернету.</string>
     <string name="privacy">Политика конфиденциальности</string>

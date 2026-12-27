@@ -29,6 +29,31 @@ class RecordsTest {
 
     // --- Counting ---
 
+    /** One such count used to make every later backup fail. */
+    @Test
+    fun theFastestTappingCanStillBeBackedUp() {
+        store { save(cat) }
+        val model = AppModel(app)
+        model.startCount(0)
+        for (at in 0L until 30_000L step Counter.BOUNCE_MS) model.tap(at)
+        model.finishCount()
+        assertEquals(POSSIBLE_RATES.last, model.result?.perMinute)
+        val all = store { everything() }
+        assertEquals(all, Backup.read(all.write()))
+    }
+
+    /** Undo used to crash here: the count had no pet to come back to. */
+    @Test
+    fun deletingAPetTakesAwayTheUndoOfItsCountsOnly() {
+        store { save(cat); save(dog); save(Reading(cat.id, 1_000, 20)); save(Reading(dog.id, 1_000, 20)) }
+        val model = AppModel(app)
+        model.show(cat); model.delete(model.readings.single())
+        model.delete(dog)
+        assertNotNull(model.message?.undo)
+        model.delete(cat)
+        assertNull(model.message)
+    }
+
     @Test
     fun ratesAreScaledToAMinute() {
         assertEquals(22, perMinute(11, 30))

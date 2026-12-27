@@ -100,6 +100,8 @@
     <string name="backup_is_newer">Cadangan ini dibuat oleh versi aplikasi yang lebih baru. Perbarui aplikasi, lalu coba lagi.</string>
     <string name="night_mode">Mode malam</string>
     <string name="night_mode_help">Menjaga layar tetap gelap agar cahaya tidak membangunkan hewan Anda.</string>
+    <string name="language">Bahasa</string>
+    <string name="language_of_phone">Sama dengan ponsel</string>
     <string name="about">Tentang</string>
     <string name="about_text">Gratis, tanpa iklan dan tanpa akun, selamanya. Kodenya terbuka dengan lisensi MIT. Aplikasi ini tidak punya akses internet.</string>
     <string name="privacy">Kebijakan privasi</string>

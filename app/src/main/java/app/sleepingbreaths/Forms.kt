@@ -228,6 +228,8 @@ fun MoreScreen(model: AppModel) = Page(stringResource(R.string.more), model::bac
         }
     }
 
+    LanguageCard(Modifier.padding(top = 16.dp))
+
     SectionTitle(stringResource(R.string.about), Modifier.padding(top = 32.dp, bottom = 4.dp))
     Text(stringResource(R.string.about_text))
     Text(stringResource(R.string.about_not_vet), Modifier.padding(top = 12.dp))

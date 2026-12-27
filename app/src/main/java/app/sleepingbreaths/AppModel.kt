@@ -29,7 +29,8 @@ sealed interface Screen {
     data class EditReading(val reading: Reading?) : Screen
 }
 
-class Message(@param:StringRes val text: Int, val undo: (() -> Unit)? = null, @param:PluralsRes val plural: Int = 0, val count: Int = 0)
+/** [undo] brings back a count of the pet [undoFor]. */
+class Message(@param:StringRes val text: Int, val undo: (() -> Unit)? = null, val undoFor: String? = null, @param:PluralsRes val plural: Int = 0, val count: Int = 0)
 
 class AppModel(app: Application) : AndroidViewModel(app) {
     private val store = Store(app)
@@ -101,6 +102,8 @@ class AppModel(app: Application) : AndroidViewModel(app) {
 
     fun delete(pet: Pet) {
         store.delete(pet)
+        // Its counts have nothing left to come back to.
+        if (message?.undoFor == pet.id) message = null
         pets = store.pets()
         if (this.pet?.id == pet.id) show(pets.firstOrNull())
     }
@@ -154,7 +157,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
         store.save(reading)
         replacing?.let { old ->
             store.delete(old)
-            message = Message(R.string.replaced, undo = { save(old) })
+            message = Message(R.string.replaced, undo = { save(old) }, undoFor = old.petId)
         }
         replacing = null
         readings = store.readings(pet.id)
@@ -187,7 +190,7 @@ class AppModel(app: Application) : AndroidViewModel(app) {
     fun delete(reading: Reading) {
         store.delete(reading)
         refresh()
-        message = Message(R.string.deleted, undo = { save(reading) })
+        message = Message(R.string.deleted, undo = { save(reading) }, undoFor = reading.petId)
     }
 
     private fun refresh() {
