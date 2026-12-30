@@ -73,9 +73,16 @@ fun Context.inChosenLanguage(): Context {
             fontScale = 0f // Not chosen here: leaves the text size of the phone alone.
         })
     } ?: this
-    // Android's own date window looks here.
-    LocaleList.setDefault(here.resources.configuration.locales)
+    here.tellDateWindow()
     return here
+}
+
+/**
+ * Android's own date window takes its language from the default of the whole app, not from the screen it opens on. Before Android 13,
+ * Android puts that back to the language of the phone at every change, such as turning the phone, so tell it again before opening one.
+ */
+fun Context.tellDateWindow() {
+    if (Build.VERSION.SDK_INT < 33) LocaleList.setDefault(resources.configuration.locales)
 }
 
 /** The choice made before the phone was updated to Android 13, or copied from an older phone. */

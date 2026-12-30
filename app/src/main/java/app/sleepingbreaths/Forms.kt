@@ -153,10 +153,12 @@ fun ReadingScreen(model: AppModel, reading: Reading?) = Page(stringResource(if (
     Row(Modifier.fillMaxWidth().padding(top = 4.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
         val time = at.local()
         LineButton(dayText(at), Modifier.weight(1f)) {
+            context.tellDateWindow()
             DatePickerDialog(context, { _, y, m, d -> at = time.with(LocalDate.of(y, m + 1, d)).toInstant().toEpochMilli() }, time.year, time.monthValue - 1, time.dayOfMonth)
                 .apply { datePicker.maxDate = System.currentTimeMillis() }.show()
         }
         LineButton(timeText(at), Modifier.weight(1f)) {
+            context.tellDateWindow()
             TimePickerDialog(context, { _, h, m -> at = time.withHour(h).withMinute(m).toInstant().toEpochMilli() }, time.hour, time.minute, DateFormat.is24HourFormat(context)).show()
         }
     }
@@ -284,7 +286,13 @@ private fun DeleteButton(text: String, onClick: () -> Unit) =
 @Composable
 fun nightIsAChoice(model: AppModel) = model.night || !isSystemInDarkTheme()
 
-/** Android's own date and time windows follow the phone, so they have to be told. */
-private fun Context.atNight() = ContextThemeWrapper(this, R.style.App).apply {
-    applyOverrideConfiguration(Configuration().apply { uiMode = Configuration.UI_MODE_NIGHT_YES })
+/** Android's own date and time windows follow the phone, so they have to be told: that it is night, and before Android 13 also the language. */
+private fun Context.atNight(): Context {
+    val languages = resources.configuration.locales
+    return ContextThemeWrapper(this, R.style.App).apply {
+        applyOverrideConfiguration(Configuration().apply {
+            uiMode = Configuration.UI_MODE_NIGHT_YES
+            setLocales(languages)
+        })
+    }
 }
